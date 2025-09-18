@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Speech-to-Text with Deepgram</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        .upload-container { border: 1px solid #ddd; border-radius: 5px; padding: 20px; margin-bottom: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; }
+        button { background-color: #4CAF50; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #45a049; }
+        .response { margin-top: 20px; padding: 10px; background-color: #f9f9f9; border-radius: 4px; }
+        .nav-links { margin-bottom: 20px; }
+        .nav-links a { margin-right: 15px; color: #4CAF50; text-decoration: none; }
+        .nav-links a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>Speech-to-Text with Deepgram</h1>
+    
+    <div class="nav-links">
+        <a href="/">Chat</a>
+        <a href="/upload">Speech-to-Text</a>
+    </div>
+    
+    <div class="upload-container">
+        <form id="upload-form" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="audio-file">Upload Audio File:</label>
+                <input type="file" id="audio-file" name="audio_file" accept="audio/*" required>
+            </div>
+            
+            <button type="submit">Transcribe</button>
+        </form>
+        
+        <div class="response" id="response-container" style="display: none;">
+            <h3>Transcription:</h3>
+            <p id="transcription-text"></p>
+        </div>
+    </div>
+    
+    <script>
+        document.getElementById('upload-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const audioFile = document.getElementById('audio-file').files[0];
+            if (!audioFile) {
+                alert('Please select an audio file');
+                return;
+            }
+            
+            const formData = new FormData();
+            formData.append('audio_file', audioFile);
+            
+            try {
+                const response = await fetch('/upload-audio', {
+                    method: 'POST',
+                    body: formData,
+                });
+                
+                const data = await response.json();
+                
+                // Display the transcription
+                document.getElementById('response-container').style.display = 'block';
+                document.getElementById('transcription-text').textContent = data.transcription;
+            } catch (error) {
+                console.error('Error:', error);
+                alert('Error uploading audio file');
+            }
+        });
+    </script>
+</body>
+</html>

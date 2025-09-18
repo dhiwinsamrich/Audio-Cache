@@ -1,0 +1,1127 @@
+2025-09-11 15:53:56,625 - llm_service - INFO - Received user prompt: Hello
+2025-09-11 15:53:56,879 - llm_service - ERROR - Error generating content from LLM: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-09-11 15:55:56,486 - llm_service - INFO - Received user prompt: Hello
+2025-09-11 15:55:56,822 - llm_service - ERROR - Error generating content from LLM: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-09-11 16:00:19,923 - llm_service - INFO - Received user prompt: Hey assistant
+2025-09-11 16:00:20,222 - llm_service - ERROR - Error generating content from LLM: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-09-11 16:20:14,230 - llm_service - INFO - Received user prompt: Helllo
+2025-09-11 16:20:14,563 - llm_service - ERROR - Error generating content from LLM: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-09-11 16:22:24,409 - llm_service - INFO - Received user prompt: Hey
+2025-09-11 16:22:24,712 - llm_service - ERROR - Error generating content from LLM: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-09-11 16:27:42,904 - llm_service - INFO - Received user prompt: Hello
+2025-09-11 16:27:43,225 - llm_service - ERROR - Error generating content from LLM: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-09-11 16:39:15,875 - llm_service - INFO - Received user prompt: Hello
+2025-09-11 16:39:15,875 - llm_service - ERROR - Error generating content from LLM: name 'model' is not defined
+2025-09-11 16:53:09,116 - llm_service - INFO - Received user prompt: Hello
+2025-09-11 16:53:09,116 - llm_service - ERROR - Error generating content from LLM: name 'model' is not defined
+2025-09-11 16:54:22,376 - llm_service - INFO - Received user prompt: Hello
+2025-09-11 16:54:22,691 - llm_service - ERROR - Error generating content from LLM: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-09-11 16:56:11,255 - llm_service - INFO - Received user prompt: Hello
+2025-09-11 16:56:11,559 - llm_service - ERROR - Error generating content from LLM: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-09-11 17:06:19,799 - llm_service - INFO - Received user prompt: hi
+2025-09-11 17:06:19,892 - llm_service - ERROR - Error generating content from LLM: 'Client' object has no attribute 'generate_content'
+2025-09-11 17:07:27,045 - llm_service - INFO - Received user prompt: k
+2025-09-11 17:07:27,046 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 17:07:28,506 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 400 Bad Request"
+2025-09-11 17:07:28,509 - llm_service - ERROR - Error generating content from LLM: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}
+2025-09-11 17:10:08,535 - llm_service - INFO - Received user prompt: h
+2025-09-11 17:10:08,535 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 17:10:09,926 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 400 Bad Request"
+2025-09-11 17:10:09,928 - llm_service - ERROR - Error generating content from LLM: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}
+2025-09-11 17:11:32,143 - llm_service - INFO - Received user prompt: hello
+2025-09-11 17:11:32,144 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 17:11:33,927 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 17:11:33,935 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 17:11:33,936 - llm_service - INFO - LLM raw response: Hello! How can I help you today?
+
+2025-09-11 17:11:33,936 - llm_service - ERROR - Failed to parse LLM response as JSON: Hello! How can I help you today?
+
+2025-09-11 17:12:07,856 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:12:12,177 - tts_service - ERROR - Error generating speech with Deepgram: SpeakRESTOptions.__init__() got an unexpected keyword argument 'voice'
+2025-09-11 17:12:16,238 - main - ERROR - Error in manual-command: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2025-09-11 17:14:26,414 - llm_service - INFO - Received user prompt: Hi how are you
+2025-09-11 17:14:26,415 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 17:14:27,344 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 17:14:27,345 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 17:14:27,346 - llm_service - INFO - LLM raw response: ```json
+{
+  "emotion": "Neutral",
+  "response_text": "I am doing well, thank you for asking! How can I help you today?"
+}
+```
+
+2025-09-11 17:14:27,346 - llm_service - ERROR - Failed to parse LLM response as JSON: ```json
+{
+  "emotion": "Neutral",
+  "response_text": "I am doing well, thank you for asking! How can I help you today?"
+}
+```
+
+2025-09-11 17:14:35,985 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:14:40,012 - tts_service - ERROR - Error generating speech with Deepgram: SpeakRESTOptions.__init__() got an unexpected keyword argument 'voice'
+2025-09-11 17:14:44,094 - main - ERROR - Error in manual-command: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2025-09-11 17:20:39,868 - llm_service - INFO - Received user prompt: Hi
+2025-09-11 17:20:39,869 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 17:20:42,026 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 17:20:42,028 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 17:20:42,028 - llm_service - INFO - LLM raw response: ```json
+{
+  "emotion": "Neutral",
+  "response_text": "Hello there! How can I help you today?"
+}
+```
+
+2025-09-11 17:20:42,029 - llm_service - ERROR - Failed to parse LLM response as JSON: ```json
+{
+  "emotion": "Neutral",
+  "response_text": "Hello there! How can I help you today?"
+}
+```
+
+2025-09-11 17:20:51,729 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:20:56,751 - tts_service - ERROR - Error generating speech with Deepgram: SpeakRESTOptions.__init__() got an unexpected keyword argument 'voice'
+2025-09-11 17:23:44,873 - llm_service - INFO - Received user prompt: Hello how are you
+2025-09-11 17:23:44,874 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 17:23:46,860 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 17:23:46,861 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 17:23:46,862 - llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "I am doing well, thank you for asking! How can I help you today?"
+}
+2025-09-11 17:23:46,862 - llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': 'I am doing well, thank you for asking! How can I help you today?'}
+2025-09-11 17:23:55,212 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:24:07,867 - tts_service - ERROR - Error generating speech with Deepgram: SpeakRESTOptions.__init__() got an unexpected keyword argument 'voice'
+2025-09-11 17:25:41,246 - llm_service - INFO - Received user prompt: Hello how are you
+2025-09-11 17:25:41,246 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 17:25:43,321 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 17:25:43,323 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 17:25:43,323 - llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "Hello! I am doing well, thank you for asking. How can I help you today?"
+}
+2025-09-11 17:25:43,323 - llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': 'Hello! I am doing well, thank you for asking. How can I help you today?'}
+2025-09-11 17:25:51,619 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:25:56,113 - main - ERROR - Error in manual-command: 'voice_id'
+2025-09-11 17:29:09,207 - llm_service - INFO - Received user prompt: Hello how are you
+2025-09-11 17:29:09,207 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 17:29:10,165 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 17:29:10,166 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 17:29:10,167 - llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "Hello! I'm doing well, thank you for asking. How can I help you today?"
+}
+2025-09-11 17:29:10,167 - llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': "Hello! I'm doing well, thank you for asking. How can I help you today?"}
+2025-09-11 17:29:18,478 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:29:22,893 - main - ERROR - Error in manual-command: 'voice_id'
+2025-09-11 17:34:53,337 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 17:35:42,810 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 17:35:42,885 - root - INFO - No exact cache hit for neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3. Checking semantic cache...
+2025-09-11 17:36:21,982 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 17:36:22,054 - root - INFO - No exact cache hit for neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3. Checking semantic cache...
+2025-09-11 17:36:29,914 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:36:34,135 - root - INFO - No semantic cache hit for Hello, emotion: neutral. Generating new speech...
+2025-09-11 17:36:34,135 - root - ERROR - Error during speech generation for text: Hello, emotion: neutral: generate_speech() got an unexpected keyword argument 'voice_id'
+2025-09-11 17:38:06,831 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 17:38:06,901 - root - INFO - No exact cache hit for neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3. Checking semantic cache...
+2025-09-11 17:38:14,971 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:38:20,956 - root - INFO - No semantic cache hit for Hello, emotion: neutral. Generating new speech...
+2025-09-11 17:38:20,980 - root - ERROR - Error during speech generation for text: Hello, emotion: neutral: cannot unpack non-iterable coroutine object
+2025-09-11 17:39:45,136 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 17:39:45,210 - root - INFO - No exact cache hit for neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3. Checking semantic cache...
+2025-09-11 17:39:52,707 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:39:56,764 - root - INFO - No semantic cache hit for Hello, emotion: neutral. Generating new speech...
+2025-09-11 17:39:56,764 - tts_service - ERROR - Error generating speech with Deepgram: 'DeepgramClient' object has no attribute 'tts'
+2025-09-11 17:39:56,765 - root - ERROR - Speech generation failed or returned no audio/voice_id for text: Hello, emotion: neutral
+2025-09-11 17:39:56,765 - root - ERROR - Error during speech generation for text: Hello, emotion: neutral: 500: Speech generation failed.
+2025-09-11 17:40:50,110 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 17:40:50,182 - root - INFO - No exact cache hit for neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3. Checking semantic cache...
+2025-09-11 17:40:57,775 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:41:01,750 - root - INFO - No semantic cache hit for Hello, emotion: neutral. Generating new speech...
+2025-09-11 17:41:01,750 - tts_service - ERROR - Error generating speech with Deepgram: 'SpeakRouter' object has no attribute 'synthesize'
+2025-09-11 17:41:01,751 - root - ERROR - Speech generation failed or returned no audio/voice_id for text: Hello, emotion: neutral
+2025-09-11 17:41:01,751 - root - ERROR - Error during speech generation for text: Hello, emotion: neutral: 500: Speech generation failed.
+2025-09-11 17:43:07,630 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 17:43:07,700 - root - INFO - No exact cache hit for neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3. Checking semantic cache...
+2025-09-11 17:43:15,581 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:43:19,547 - root - INFO - No semantic cache hit for Hello, emotion: neutral. Generating new speech...
+2025-09-11 17:43:19,548 - tts_service - ERROR - Error generating speech with Deepgram: 'DeepgramClient' object has no attribute 'tts'
+2025-09-11 17:43:19,549 - root - ERROR - Speech generation failed or returned no audio/voice_id for text: Hello, emotion: neutral
+2025-09-11 17:43:19,549 - root - ERROR - Error during speech generation for text: Hello, emotion: neutral: 500: Speech generation failed.
+2025-09-11 17:50:07,124 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 17:50:07,212 - root - INFO - No exact cache hit for neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3. Checking semantic cache...
+2025-09-11 17:50:15,703 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:50:20,070 - root - INFO - No semantic cache hit for Hello, emotion: neutral. Generating new speech...
+2025-09-11 17:50:20,071 - services.tts_service - ERROR - Error generating speech with Deepgram: 'DeepgramClient' object has no attribute 'tts'
+2025-09-11 17:50:20,071 - root - ERROR - Speech generation failed or returned no audio/voice_id for text: Hello, emotion: neutral
+2025-09-11 17:50:20,071 - root - ERROR - Error during speech generation for text: Hello, emotion: neutral: 500: Speech generation failed.
+2025-09-11 17:51:49,034 - root - INFO - Received /manual-command request: Command='speak', Text='Hello how are you', Emotion='neutral'
+2025-09-11 17:51:49,112 - root - INFO - No exact cache hit for neutral\1801eec6cef99cc8aa54f60d974dd8d5e29bb23db7c175b6a85ecee44d9464b0.mp3. Checking semantic cache...
+2025-09-11 17:51:57,280 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:52:01,253 - root - INFO - No semantic cache hit for Hello how are you, emotion: neutral. Generating new speech...
+2025-09-11 17:52:01,253 - services.tts_service - ERROR - Error generating speech with Deepgram: 'DeepgramClient' object has no attribute 'tts'
+2025-09-11 17:52:01,253 - root - ERROR - Speech generation failed or returned no audio/voice_id for text: Hello how are you, emotion: neutral
+2025-09-11 17:52:01,254 - root - ERROR - Error during speech generation for text: Hello how are you, emotion: neutral: 500: Speech generation failed.
+2025-09-11 17:56:55,402 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 17:56:55,470 - root - INFO - No exact cache hit for neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3. Checking semantic cache...
+2025-09-11 17:57:03,478 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:57:07,907 - root - INFO - No semantic cache hit for Hello, emotion: neutral. Generating new speech...
+2025-09-11 17:57:09,024 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 17:57:09,040 - services.tts_service - INFO - --- Generated speech with Deepgram for text: 'Hello' with emotion: 'neutral' ---
+2025-09-11 17:57:09,040 - root - ERROR - Error during speech generation for text: Hello, emotion: neutral: save_to_cache() takes 2 positional arguments but 3 were given
+2025-09-11 17:58:25,956 - root - INFO - Received /manual-command request: Command='speak', Text='hello', Emotion='neutral'
+2025-09-11 17:58:26,029 - root - INFO - No exact cache hit for neutral\bf73172535de8068f85224d46710a60828d631584ae86bc7c63a918f17f28993.mp3. Checking semantic cache...
+2025-09-11 17:58:33,782 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 17:58:38,694 - root - INFO - No semantic cache hit for hello, emotion: neutral. Generating new speech...
+2025-09-11 17:58:39,897 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 17:58:39,900 - services.tts_service - INFO - --- Generated speech with Deepgram for text: 'hello' with emotion: 'neutral' ---
+2025-09-11 17:58:39,901 - root - ERROR - Error during speech generation for text: hello, emotion: neutral: save_to_cache() takes 2 positional arguments but 3 were given
+2025-09-11 18:00:21,293 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 18:00:21,388 - root - INFO - No exact cache hit for neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3. Checking semantic cache...
+2025-09-11 18:00:33,332 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 18:00:37,541 - root - INFO - No semantic cache hit for Hello, emotion: neutral. Generating new speech...
+2025-09-11 18:00:38,732 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 18:00:38,735 - services.tts_service - INFO - --- Generated speech with Deepgram for text: 'Hello' with emotion: 'neutral' ---
+2025-09-11 18:00:38,736 - root - ERROR - Error during speech generation for text: Hello, emotion: neutral: save_to_cache() takes 2 positional arguments but 3 were given
+2025-09-11 18:08:30,839 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 18:08:30,916 - root - INFO - No exact cache hit for neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3. Checking semantic cache...
+2025-09-11 18:08:38,497 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 18:08:42,516 - root - INFO - No semantic cache hit for Hello, emotion: neutral. Generating new speech...
+2025-09-11 18:08:43,680 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 18:08:43,681 - services.tts_service - INFO - --- Generated speech with Deepgram for text: 'Hello' with emotion: 'neutral' ---
+2025-09-11 18:08:43,682 - root - ERROR - Error during speech generation for text: Hello, emotion: neutral: a bytes-like object is required, not '_io.BytesIO'
+2025-09-11 18:09:53,540 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 18:09:53,540 - root - INFO - Exact cache hit for key: neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3
+2025-09-11 18:09:53,541 - root - INFO - Manual 'speak' command for 'Hello' took 0.00 seconds. Cache hit type: exact
+2025-09-11 18:10:05,796 - root - INFO - Received /manual-command request: Command='speak', Text='How are you', Emotion='neutral'
+2025-09-11 18:10:05,860 - root - INFO - No exact cache hit for neutral\ace6e1f76d0335b55d6312749161e2f72eec2d4029b3f84af8555bbc1f3c2008.mp3. Checking semantic cache...
+2025-09-11 18:10:13,654 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 18:10:17,589 - root - INFO - No semantic cache hit for How are you, emotion: neutral. Generating new speech...
+2025-09-11 18:10:18,709 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 18:10:18,712 - services.tts_service - INFO - --- Generated speech with Deepgram for text: 'How are you' with emotion: 'neutral' ---
+2025-09-11 18:10:18,978 - root - INFO - Generated new speech and saved to cache: ./audio_cache\neutral\ace6e1f76d0335b55d6312749161e2f72eec2d4029b3f84af8555bbc1f3c2008.mp3
+2025-09-11 18:10:18,978 - root - INFO - Manual 'speak' command for 'How are you' took 13.18 seconds. Cache hit type: generated
+2025-09-11 18:11:13,763 - root - INFO - Received /manual-command request: Command='speak', Text='I am fine', Emotion='neutral'
+2025-09-11 18:11:13,765 - root - INFO - No exact cache hit for neutral\50f0e5eacf1a582c10fda8516aa80d13dc0abc52dd20e1d79a2f8c7b5f4fd6fc.mp3. Checking semantic cache...
+2025-09-11 18:11:13,789 - root - INFO - No semantic cache hit for I am fine, emotion: neutral. Generating new speech...
+2025-09-11 18:11:14,971 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 18:11:14,972 - services.tts_service - INFO - --- Generated speech with Deepgram for text: 'I am fine' with emotion: 'neutral' ---
+2025-09-11 18:11:15,202 - root - INFO - Generated new speech and saved to cache: ./audio_cache\neutral\50f0e5eacf1a582c10fda8516aa80d13dc0abc52dd20e1d79a2f8c7b5f4fd6fc.mp3
+2025-09-11 18:11:15,203 - root - INFO - Manual 'speak' command for 'I am fine' took 1.44 seconds. Cache hit type: generated
+2025-09-11 18:12:08,854 - root - INFO - Received /manual-command request: Command='speak', Text='I am fine - excited', Emotion='neutral'
+2025-09-11 18:12:08,855 - root - INFO - No exact cache hit for neutral\d9d4f0e6aaef6ccc76cca672902984aef883e16839e0d1a2bb3e45e6cdc97e93.mp3. Checking semantic cache...
+2025-09-11 18:12:08,880 - root - INFO - No semantic cache hit for I am fine - excited, emotion: neutral. Generating new speech...
+2025-09-11 18:12:10,070 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 18:12:10,107 - services.tts_service - INFO - --- Generated speech with Deepgram for text: 'I am fine - excited' with emotion: 'neutral' ---
+2025-09-11 18:12:10,587 - root - INFO - Generated new speech and saved to cache: ./audio_cache\neutral\d9d4f0e6aaef6ccc76cca672902984aef883e16839e0d1a2bb3e45e6cdc97e93.mp3
+2025-09-11 18:12:10,587 - root - INFO - Manual 'speak' command for 'I am fine - excited' took 1.73 seconds. Cache hit type: generated
+2025-09-11 18:13:45,977 - root - INFO - Received /manual-command request: Command='speak', Text='How are you', Emotion='neutral'
+2025-09-11 18:13:45,978 - root - INFO - Exact cache hit for key: neutral\ace6e1f76d0335b55d6312749161e2f72eec2d4029b3f84af8555bbc1f3c2008.mp3
+2025-09-11 18:13:45,978 - root - INFO - Manual 'speak' command for 'How are you' took 0.00 seconds. Cache hit type: exact
+2025-09-11 18:26:22,573 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 18:26:22,574 - root - INFO - Exact cache hit for key: neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3
+2025-09-11 18:26:22,574 - root - INFO - Manual 'speak' command for 'Hello' took 0.00 seconds. Cache hit type: exact
+2025-09-11 18:26:31,092 - root - INFO - Received /manual-command request: Command='speak', Text='Are you ok', Emotion='neutral'
+2025-09-11 18:26:31,166 - root - INFO - No exact cache hit for neutral\de9e4f56581ee9fadff02ac844b58747e3c12662063be0c3d1e1c23694c88cab.mp3. Checking semantic cache...
+2025-09-11 18:26:38,749 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 18:26:42,661 - root - INFO - No semantic cache hit for Are you ok, emotion: neutral. Generating new speech...
+2025-09-11 18:26:43,793 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 18:26:43,795 - services.tts_service - INFO - --- Generated speech with Deepgram for text: 'Are you ok' with emotion: 'neutral' ---
+2025-09-11 18:26:43,959 - root - INFO - Generated new speech and saved to cache: ./audio_cache\neutral\de9e4f56581ee9fadff02ac844b58747e3c12662063be0c3d1e1c23694c88cab.mp3
+2025-09-11 18:26:43,960 - root - INFO - Manual 'speak' command for 'Are you ok' took 12.87 seconds. Cache hit type: generated
+2025-09-11 18:27:42,375 - root - INFO - Received /manual-command request: Command='speak', Text='Thank you sooo much', Emotion='neutral'
+2025-09-11 18:27:42,376 - root - INFO - No exact cache hit for neutral\942b37c5ca375c5bbc8b2995ded2971c083d573f0da0ebe0016593daacb05e25.mp3. Checking semantic cache...
+2025-09-11 18:27:42,392 - root - INFO - No semantic cache hit for Thank you sooo much, emotion: neutral. Generating new speech...
+2025-09-11 18:27:43,614 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 18:27:43,615 - services.tts_service - INFO - --- Generated speech with Deepgram for text: 'Thank you sooo much' with emotion: 'neutral' ---
+2025-09-11 18:27:44,185 - root - INFO - Generated new speech and saved to cache: ./audio_cache\neutral\942b37c5ca375c5bbc8b2995ded2971c083d573f0da0ebe0016593daacb05e25.mp3
+2025-09-11 18:27:44,185 - root - INFO - Manual 'speak' command for 'Thank you sooo much' took 1.81 seconds. Cache hit type: generated
+2025-09-11 18:28:20,911 - root - INFO - Received /manual-command request: Command='speak', Text='Never see me again', Emotion='neutral'
+2025-09-11 18:28:20,913 - root - INFO - No exact cache hit for neutral\69352f691dc542081b36c0fdf2067869534b4924f56a402c1d0f750d6b7785ae.mp3. Checking semantic cache...
+2025-09-11 18:28:20,929 - root - INFO - No semantic cache hit for Never see me again, emotion: neutral. Generating new speech...
+2025-09-11 18:28:22,137 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 18:28:22,139 - services.tts_service - INFO - --- Generated speech with Deepgram for text: 'Never see me again' with emotion: 'neutral' ---
+2025-09-11 18:28:22,620 - root - INFO - Generated new speech and saved to cache: ./audio_cache\neutral\69352f691dc542081b36c0fdf2067869534b4924f56a402c1d0f750d6b7785ae.mp3
+2025-09-11 18:28:22,621 - root - INFO - Manual 'speak' command for 'Never see me again' took 1.71 seconds. Cache hit type: generated
+2025-09-11 21:17:39,980 - root - INFO - Received /manual-command request: Command='speak', Text='Hello', Emotion='neutral'
+2025-09-11 21:17:40,192 - root - INFO - No exact cache hit for neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3. Checking semantic cache...
+2025-09-11 21:17:53,596 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 21:17:58,260 - root - INFO - No semantic cache hit for Hello, emotion: neutral. Generating new speech...
+2025-09-11 21:17:58,261 - services.tts_service - ERROR - Error generating speech with Deepgram: 'SpeakRESTClient' object has no attribute 'synthesize'
+2025-09-11 21:17:58,569 - root - INFO - Generated new speech and saved to cache: ./audio_cache\neutral\a439edd51a2c76e4b2df45a6d340d7474c252454d514cb4502a8ac651888722d.mp3
+2025-09-11 21:17:58,570 - root - INFO - Manual 'speak' command for 'Hello' took 18.59 seconds. Cache hit type: generated
+2025-09-11 21:36:29,591 - root - INFO - Received conversation request: Hi How are you
+2025-09-11 21:36:29,592 - services.llm_service - INFO - Received user prompt: Hi How are you
+2025-09-11 21:36:29,592 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:36:30,961 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:36:30,967 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:36:30,968 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "Hello! I'm doing well, thank you for asking. How can I help you today?"
+}
+2025-09-11 21:36:30,969 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': "Hello! I'm doing well, thank you for asking. How can I help you today?"}
+2025-09-11 21:36:30,975 - root - INFO - Received /manual-command request: Command='speak', Text='Hello! I'm doing well, thank you for asking. How can I help you today?', Emotion='Neutral'
+2025-09-11 21:36:31,051 - root - INFO - No exact cache hit for Neutral\fc6cc70b0f7057b54e4bf11c13380fddfbb8b93d3bd0afb8fc0105b401698ac8.mp3. Checking semantic cache...
+2025-09-11 21:36:39,506 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 21:40:51,291 - root - INFO - Received /speak-test request for text: Hello, how are you today?, emotion: Happy
+2025-09-11 21:40:51,292 - root - INFO - Generated cache key: Happy\40c32203634c758500e70d0d69aed9fa430c6e6194152c2cddac43325aa656de.mp3
+2025-09-11 21:40:51,387 - root - INFO - No exact cache hit for Happy\40c32203634c758500e70d0d69aed9fa430c6e6194152c2cddac43325aa656de.mp3. Checking semantic cache...
+2025-09-11 21:40:59,561 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 21:41:05,776 - root - INFO - No semantic cache hit for Hello, how are you today?, emotion: Happy. Generating new speech...
+2025-09-11 21:41:07,000 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-luna-en "HTTP/1.1 200 OK"
+2025-09-11 21:41:07,004 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:41:07,288 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Happy\40c32203634c758500e70d0d69aed9fa430c6e6194152c2cddac43325aa656de.mp3
+2025-09-11 21:41:07,288 - root - INFO - Speech generation/retrieval for 'Hello, how are you today?' took 16.00 seconds. Cache hit type: generated
+2025-09-11 21:41:07,298 - root - INFO - Received /speak-test request for text: Hello, how are you today?, emotion: Happy
+2025-09-11 21:41:07,299 - root - INFO - Generated cache key: Happy\40c32203634c758500e70d0d69aed9fa430c6e6194152c2cddac43325aa656de.mp3
+2025-09-11 21:41:07,299 - root - INFO - Exact cache hit for key: Happy\40c32203634c758500e70d0d69aed9fa430c6e6194152c2cddac43325aa656de.mp3
+2025-09-11 21:41:07,299 - root - INFO - Speech generation/retrieval for 'Hello, how are you today?' took 0.00 seconds. Cache hit type: exact
+2025-09-11 21:41:07,302 - root - INFO - Received conversation request: Hello, how are you today?
+2025-09-11 21:41:07,302 - services.llm_service - INFO - Received user prompt: Hello, how are you today?
+2025-09-11 21:41:07,302 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:41:08,275 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:41:08,277 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:41:08,277 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "Hello! I am functioning as intended. How can I assist you today?"
+}
+2025-09-11 21:41:08,277 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': 'Hello! I am functioning as intended. How can I assist you today?'}
+2025-09-11 21:41:08,283 - root - INFO - Received /manual-command request: Command='speak', Text='Hello! I am functioning as intended. How can I assist you today?', Emotion='Neutral'
+2025-09-11 21:41:08,284 - root - INFO - No exact cache hit for Neutral\d2c3c1ef9428507ef407f2a8b192f64e33d6e4d5b95ac303c6c2df91015981bb.mp3. Checking semantic cache...
+2025-09-11 21:41:08,303 - root - INFO - No semantic cache hit for Hello! I am functioning as intended. How can I assist you today?, emotion: Neutral. Generating new speech...
+2025-09-11 21:41:09,445 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:41:09,706 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:41:09,935 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Neutral\d2c3c1ef9428507ef407f2a8b192f64e33d6e4d5b95ac303c6c2df91015981bb.mp3
+2025-09-11 21:41:09,935 - root - INFO - Manual 'speak' command for 'Hello! I am functioning as intended. How can I assist you today?' took 1.65 seconds. Cache hit type: generated
+2025-09-11 21:42:27,503 - services.voice_bot - INFO - Voice bot started. Always listening.
+2025-09-11 21:42:28,022 - services.voice_bot - INFO - Microphone initialized
+2025-09-11 21:42:28,330 - services.voice_bot - INFO - Adjusting for ambient noise...
+2025-09-11 21:42:30,332 - services.voice_bot - INFO - Energy threshold set to: 3156.088918946363
+2025-09-11 21:42:31,506 - services.voice_bot - INFO - Voice bot stopped
+2025-09-11 21:42:46,516 - services.voice_bot - INFO - Voice bot started. Always listening.
+2025-09-11 21:42:46,877 - services.voice_bot - INFO - Microphone initialized
+2025-09-11 21:42:47,207 - services.voice_bot - INFO - Adjusting for ambient noise...
+2025-09-11 21:42:49,210 - services.voice_bot - INFO - Energy threshold set to: 1074.655397913835
+2025-09-11 21:42:51,401 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:42:51,402 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:42:51,403 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:42:51,403 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:42:51,404 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:42:51,404 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:42:51,404 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:42:52,363 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:42:52,365 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:42:52,365 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand this is frustrating. I'll try again now and hopefully get it right this time."
+}
+2025-09-11 21:42:52,365 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand this is frustrating. I'll try again now and hopefully get it right this time."}
+2025-09-11 21:42:52,365 - services.voice_bot - INFO - LLM response: 'I understand this is frustrating. I'll try again now and hopefully get it right this time.' (emotion: Frustrated)
+2025-09-11 21:42:52,366 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:42:53,559 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:42:53,783 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:42:53,783 - services.voice_bot - INFO - Generated speech audio (111 bytes)
+2025-09-11 21:42:59,098 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:42:59,098 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:42:59,099 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:42:59,099 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:42:59,100 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:42:59,100 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:42:59,100 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:43:00,102 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:43:00,104 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:43:00,104 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration with the transcription error. I'll try again to get it right for you."
+}
+2025-09-11 21:43:00,104 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration with the transcription error. I'll try again to get it right for you."}
+2025-09-11 21:43:00,105 - services.voice_bot - INFO - LLM response: 'I understand your frustration with the transcription error. I'll try again to get it right for you.' (emotion: Frustrated)
+2025-09-11 21:43:00,105 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:43:01,254 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:43:01,473 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:43:01,473 - services.voice_bot - INFO - Generated speech audio (120 bytes)
+2025-09-11 21:43:05,875 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:43:05,876 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:43:05,876 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:43:05,877 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:43:05,878 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:43:05,878 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:43:05,878 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:43:06,882 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:43:06,883 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:43:06,883 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand this is frustrating. I'll retry the audio transcription now."
+}
+2025-09-11 21:43:06,883 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand this is frustrating. I'll retry the audio transcription now."}
+2025-09-11 21:43:06,884 - services.voice_bot - INFO - LLM response: 'I understand this is frustrating. I'll retry the audio transcription now.' (emotion: Frustrated)
+2025-09-11 21:43:06,884 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:43:08,219 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:43:08,490 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:43:08,490 - services.voice_bot - INFO - Generated speech audio (94 bytes)
+2025-09-11 21:43:14,272 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:43:14,273 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:43:14,273 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:43:14,273 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:43:14,274 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:43:14,274 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:43:14,275 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:43:15,334 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:43:15,335 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:43:15,335 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll try transcribing the audio again right away. Thanks for letting me know."
+}
+2025-09-11 21:43:15,335 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll try transcribing the audio again right away. Thanks for letting me know."}
+2025-09-11 21:43:15,336 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll try transcribing the audio again right away. Thanks for letting me know.' (emotion: Frustrated)
+2025-09-11 21:43:15,336 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:43:16,789 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:43:17,066 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:43:17,066 - services.voice_bot - INFO - Generated speech audio (129 bytes)
+2025-09-11 21:43:23,934 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:43:23,934 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:43:23,935 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:43:23,935 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:43:23,936 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:43:23,936 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:43:23,937 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:43:24,960 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:43:24,962 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:43:24,962 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll try again to transcribe the audio. Please let me know if it continues to fail."
+}
+2025-09-11 21:43:24,962 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll try again to transcribe the audio. Please let me know if it continues to fail."}
+2025-09-11 21:43:24,963 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll try again to transcribe the audio. Please let me know if it continues to fail.' (emotion: Frustrated)
+2025-09-11 21:43:24,963 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:43:30,224 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:43:39,130 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:43:39,130 - services.voice_bot - INFO - Generated speech audio (135 bytes)
+2025-09-11 21:43:43,901 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:43:43,901 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:43:43,902 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:43:43,902 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:43:43,903 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:43:43,904 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:43:43,904 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:43:45,195 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:43:45,197 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:43:45,197 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll retry the transcription process now."
+}
+2025-09-11 21:43:45,198 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll retry the transcription process now."}
+2025-09-11 21:43:45,198 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll retry the transcription process now.' (emotion: Frustrated)
+2025-09-11 21:43:45,198 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:43:47,421 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:43:48,612 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:43:48,612 - services.voice_bot - INFO - Generated speech audio (93 bytes)
+2025-09-11 21:43:54,475 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:43:54,476 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:43:54,476 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:43:54,477 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:43:54,478 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:43:54,479 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:43:54,479 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:43:55,440 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:43:55,442 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:43:55,442 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll retry the transcription now."
+}
+2025-09-11 21:43:55,442 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll retry the transcription now."}
+2025-09-11 21:43:55,443 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll retry the transcription now.' (emotion: Frustrated)
+2025-09-11 21:43:55,443 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:43:56,578 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:43:56,811 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:43:56,811 - services.voice_bot - INFO - Generated speech audio (85 bytes)
+2025-09-11 21:44:00,993 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:44:00,993 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:44:00,994 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:44:00,994 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:44:00,995 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:44:00,995 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:44:00,995 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:44:02,071 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:44:02,072 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:44:02,073 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll try again to transcribe the audio. I'll do my best to get it right this time."
+}
+2025-09-11 21:44:02,073 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll try again to transcribe the audio. I'll do my best to get it right this time."}
+2025-09-11 21:44:02,073 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll try again to transcribe the audio. I'll do my best to get it right this time.' (emotion: Frustrated)
+2025-09-11 21:44:02,073 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:44:03,579 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:44:03,897 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:44:03,897 - services.voice_bot - INFO - Generated speech audio (134 bytes)
+2025-09-11 21:44:08,355 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:44:08,356 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:44:08,356 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:44:08,357 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:44:08,358 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:44:08,358 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:44:08,358 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:44:09,439 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:44:09,440 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:44:09,440 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand this is frustrating. I'll try transcribing the audio again. Please give me a moment."
+}
+2025-09-11 21:44:09,441 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand this is frustrating. I'll try transcribing the audio again. Please give me a moment."}
+2025-09-11 21:44:09,441 - services.voice_bot - INFO - LLM response: 'I understand this is frustrating. I'll try transcribing the audio again. Please give me a moment.' (emotion: Frustrated)
+2025-09-11 21:44:09,441 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:44:10,514 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:44:10,734 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:44:10,734 - services.voice_bot - INFO - Generated speech audio (118 bytes)
+2025-09-11 21:44:17,126 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:44:17,126 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:44:17,127 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:44:17,127 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:44:17,128 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:44:17,128 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:44:17,129 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:44:18,227 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:44:18,229 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:44:18,229 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration with the transcription error. I'll try again immediately."
+}
+2025-09-11 21:44:18,229 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration with the transcription error. I'll try again immediately."}
+2025-09-11 21:44:18,230 - services.voice_bot - INFO - LLM response: 'I understand your frustration with the transcription error. I'll try again immediately.' (emotion: Frustrated)
+2025-09-11 21:44:18,230 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:44:19,644 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:44:19,919 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:44:19,919 - services.voice_bot - INFO - Generated speech audio (108 bytes)
+2025-09-11 21:44:23,997 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:44:23,998 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:44:23,999 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:44:23,999 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:44:24,000 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:44:24,000 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:44:24,000 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:44:25,067 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:44:25,069 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:44:25,069 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll retry the transcription process now."
+}
+2025-09-11 21:44:25,070 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll retry the transcription process now."}
+2025-09-11 21:44:25,070 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll retry the transcription process now.' (emotion: Frustrated)
+2025-09-11 21:44:25,070 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:44:26,420 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:44:26,709 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:44:26,709 - services.voice_bot - INFO - Generated speech audio (93 bytes)
+2025-09-11 21:44:32,430 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:44:32,431 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:44:32,432 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:44:32,432 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:44:32,433 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:44:32,433 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:44:32,434 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:44:34,859 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:44:34,860 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:44:34,860 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll retry the transcription right away."
+}
+2025-09-11 21:44:34,860 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll retry the transcription right away."}
+2025-09-11 21:44:34,861 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll retry the transcription right away.' (emotion: Frustrated)
+2025-09-11 21:44:34,861 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:44:35,943 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:44:36,155 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:44:36,156 - services.voice_bot - INFO - Generated speech audio (92 bytes)
+2025-09-11 21:44:39,693 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:44:39,693 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:44:39,694 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:44:39,695 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:44:39,696 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:44:39,696 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:44:39,696 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:44:40,700 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:44:40,702 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:44:40,702 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll retry the transcription process now."
+}
+2025-09-11 21:44:40,702 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll retry the transcription process now."}
+2025-09-11 21:44:40,703 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll retry the transcription process now.' (emotion: Frustrated)
+2025-09-11 21:44:40,703 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:44:41,847 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:44:42,067 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:44:42,068 - services.voice_bot - INFO - Generated speech audio (93 bytes)
+2025-09-11 21:44:49,586 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:44:49,587 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:44:49,587 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:44:49,588 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:44:49,589 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:44:49,589 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:44:49,589 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:44:50,551 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:44:50,552 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:44:50,552 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll try again to transcribe the audio. Thanks for letting me know."
+}
+2025-09-11 21:44:50,553 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll try again to transcribe the audio. Thanks for letting me know."}
+2025-09-11 21:44:50,553 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll try again to transcribe the audio. Thanks for letting me know.' (emotion: Frustrated)
+2025-09-11 21:44:50,553 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:44:51,755 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:44:51,987 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:44:51,987 - services.voice_bot - INFO - Generated speech audio (119 bytes)
+2025-09-11 21:44:56,874 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:44:56,874 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:44:56,875 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:44:56,875 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:44:56,876 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:44:56,876 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:44:56,876 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:44:57,843 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:44:57,844 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:44:57,845 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll retry the audio transcription now."
+}
+2025-09-11 21:44:57,845 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll retry the audio transcription now."}
+2025-09-11 21:44:57,845 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll retry the audio transcription now.' (emotion: Frustrated)
+2025-09-11 21:44:57,845 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:44:58,905 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en "HTTP/1.1 200 OK"
+2025-09-11 21:44:59,122 - services.tts_service - ERROR - Error generating speech with Deepgram: object SpeakRESTResponse can't be used in 'await' expression
+2025-09-11 21:44:59,123 - services.voice_bot - INFO - Generated speech audio (91 bytes)
+2025-09-11 21:46:35,184 - services.voice_bot - INFO - Voice bot started. Always listening.
+2025-09-11 21:46:35,583 - services.voice_bot - INFO - Microphone initialized
+2025-09-11 21:46:35,918 - services.voice_bot - INFO - Adjusting for ambient noise...
+2025-09-11 21:46:37,922 - services.voice_bot - INFO - Energy threshold set to: 1142.4625524047765
+2025-09-11 21:46:42,598 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:46:42,598 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:46:42,599 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:46:42,599 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:46:42,600 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:46:42,600 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:46:42,601 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:46:43,745 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:46:43,747 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:46:43,747 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll try again to transcribe the audio more accurately."
+}
+2025-09-11 21:46:43,747 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll try again to transcribe the audio more accurately."}
+2025-09-11 21:46:43,747 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll try again to transcribe the audio more accurately.' (emotion: Frustrated)
+2025-09-11 21:46:43,748 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:46:43,748 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=86
+2025-09-11 21:46:44,899 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 21:46:44,911 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 21:46:44,911 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'I understand your frustration. I'll try again to t...'
+2025-09-11 21:46:44,912 - services.voice_bot - INFO - Raw audio data size: 88244 bytes
+2025-09-11 21:46:44,912 - services.voice_bot - INFO - Generated valid speech audio, base64 length: 117660
+2025-09-11 21:46:49,475 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:46:49,476 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:46:49,476 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:46:49,476 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:46:49,478 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:46:49,478 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:46:49,478 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:46:50,863 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:46:50,864 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:46:50,864 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll retry transcribing the audio now. Thanks for letting me know!"
+}
+2025-09-11 21:46:50,865 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll retry transcribing the audio now. Thanks for letting me know!"}
+2025-09-11 21:46:50,865 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll retry transcribing the audio now. Thanks for letting me know!' (emotion: Frustrated)
+2025-09-11 21:46:50,865 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:46:50,865 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=97
+2025-09-11 21:46:52,147 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 21:46:52,148 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 21:46:52,149 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'I understand your frustration. I'll retry transcri...'
+2025-09-11 21:46:52,149 - services.voice_bot - INFO - Raw audio data size: 88244 bytes
+2025-09-11 21:46:52,150 - services.voice_bot - INFO - Generated valid speech audio, base64 length: 117660
+2025-09-11 21:46:57,941 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:46:57,942 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:46:57,942 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:46:57,942 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:46:57,943 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:46:57,944 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:46:57,944 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:46:59,185 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:46:59,187 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:46:59,187 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll try transcribing the audio again. Please let me know if the issue persists."
+}
+2025-09-11 21:46:59,188 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll try transcribing the audio again. Please let me know if the issue persists."}
+2025-09-11 21:46:59,188 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll try transcribing the audio again. Please let me know if the issue persists.' (emotion: Frustrated)
+2025-09-11 21:46:59,188 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:46:59,188 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=111
+2025-09-11 21:47:00,452 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 21:47:00,453 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 21:47:00,453 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'I understand your frustration. I'll try transcribi...'
+2025-09-11 21:47:00,453 - services.voice_bot - INFO - Raw audio data size: 88244 bytes
+2025-09-11 21:47:00,454 - services.voice_bot - INFO - Generated valid speech audio, base64 length: 117660
+2025-09-11 21:47:03,605 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:47:03,605 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:47:03,606 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:47:03,606 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:47:03,607 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:47:03,607 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:47:03,607 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:47:05,166 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:47:05,168 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:47:05,169 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand this is frustrating. I'll retry the transcription process now. Let me know if it fails again."
+}
+2025-09-11 21:47:05,169 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand this is frustrating. I'll retry the transcription process now. Let me know if it fails again."}
+2025-09-11 21:47:05,169 - services.voice_bot - INFO - LLM response: 'I understand this is frustrating. I'll retry the transcription process now. Let me know if it fails again.' (emotion: Frustrated)
+2025-09-11 21:47:05,169 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:47:05,170 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=106
+2025-09-11 21:47:07,331 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 21:47:07,332 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 21:47:07,332 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'I understand this is frustrating. I'll retry the t...'
+2025-09-11 21:47:07,333 - services.voice_bot - INFO - Raw audio data size: 88244 bytes
+2025-09-11 21:47:07,334 - services.voice_bot - INFO - Generated valid speech audio, base64 length: 117660
+2025-09-11 21:47:12,781 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:47:12,781 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:47:12,782 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:47:12,782 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:47:12,783 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:47:12,783 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:47:12,783 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:47:13,823 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:47:13,825 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:47:13,825 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll retry the transcription now."
+}
+2025-09-11 21:47:13,826 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll retry the transcription now."}
+2025-09-11 21:47:13,826 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll retry the transcription now.' (emotion: Frustrated)
+2025-09-11 21:47:13,826 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:47:13,826 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=64
+2025-09-11 21:47:16,026 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 21:47:16,026 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 21:47:16,027 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'I understand your frustration. I'll retry the tran...'
+2025-09-11 21:47:16,027 - services.voice_bot - INFO - Raw audio data size: 88244 bytes
+2025-09-11 21:47:16,028 - services.voice_bot - INFO - Generated valid speech audio, base64 length: 117660
+2025-09-11 21:47:25,354 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:47:25,354 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:47:25,355 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:47:25,355 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:47:25,356 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:47:25,356 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:47:25,357 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:47:26,261 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:47:26,262 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:47:26,262 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand your frustration. I'll try again with the audio transcription."
+}
+2025-09-11 21:47:26,263 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand your frustration. I'll try again with the audio transcription."}
+2025-09-11 21:47:26,263 - services.voice_bot - INFO - LLM response: 'I understand your frustration. I'll try again with the audio transcription.' (emotion: Frustrated)
+2025-09-11 21:47:26,263 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:47:26,263 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=75
+2025-09-11 21:47:27,482 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 21:47:27,483 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 21:47:27,483 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'I understand your frustration. I'll try again with...'
+2025-09-11 21:47:27,484 - services.voice_bot - INFO - Raw audio data size: 88244 bytes
+2025-09-11 21:47:27,484 - services.voice_bot - INFO - Generated valid speech audio, base64 length: 117660
+2025-09-11 21:47:32,879 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:47:32,879 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:47:32,880 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:47:32,880 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:47:32,881 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:47:32,881 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:47:32,881 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:47:33,831 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:47:33,832 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:47:33,832 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand this is frustrating. I'll retry the transcription process now."
+}
+2025-09-11 21:47:33,833 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand this is frustrating. I'll retry the transcription process now."}
+2025-09-11 21:47:33,833 - services.voice_bot - INFO - LLM response: 'I understand this is frustrating. I'll retry the transcription process now.' (emotion: Frustrated)
+2025-09-11 21:47:33,833 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:47:33,833 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=75
+2025-09-11 21:47:35,078 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 21:47:35,079 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 21:47:35,080 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'I understand this is frustrating. I'll retry the t...'
+2025-09-11 21:47:35,080 - services.voice_bot - INFO - Raw audio data size: 88244 bytes
+2025-09-11 21:47:35,080 - services.voice_bot - INFO - Generated valid speech audio, base64 length: 117660
+2025-09-11 21:47:42,394 - deepgram.clients.listen.v1.rest.client - ERROR - Unknown transcription source type
+2025-09-11 21:47:42,395 - services.stt_service - ERROR - Error transcribing audio with Deepgram: DeepgramTypeError: Unknown transcription source type
+2025-09-11 21:47:42,395 - services.voice_bot - INFO - Transcribed command: 'Error transcribing audio. Please try again.'
+2025-09-11 21:47:42,396 - services.voice_bot - INFO - Processing meaningful command: Error transcribing audio. Please try again.
+2025-09-11 21:47:42,396 - services.voice_bot - INFO - Getting LLM response for: Error transcribing audio. Please try again.
+2025-09-11 21:47:42,397 - services.llm_service - INFO - Received user prompt: Error transcribing audio. Please try again.
+2025-09-11 21:47:42,397 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:47:42,424 - services.voice_bot - INFO - Voice bot stopped
+2025-09-11 21:47:43,385 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:47:43,386 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:47:43,386 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Frustrated",
+  "response_text": "I understand this is frustrating. I'll retry the transcription immediately."
+}
+2025-09-11 21:47:43,387 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Frustrated', 'response_text': "I understand this is frustrating. I'll retry the transcription immediately."}
+2025-09-11 21:47:43,387 - services.voice_bot - INFO - LLM response: 'I understand this is frustrating. I'll retry the transcription immediately.' (emotion: Frustrated)
+2025-09-11 21:47:43,387 - services.voice_bot - INFO - Generating speech for response...
+2025-09-11 21:47:43,387 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=75
+2025-09-11 21:47:44,472 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 21:47:44,472 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 21:47:44,473 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'I understand this is frustrating. I'll retry the t...'
+2025-09-11 21:47:44,473 - services.voice_bot - INFO - Raw audio data size: 88244 bytes
+2025-09-11 21:47:44,474 - services.voice_bot - INFO - Generated valid speech audio, base64 length: 117660
+2025-09-11 21:48:06,606 - root - INFO - Received conversation request: Hello how are you
+2025-09-11 21:48:06,607 - services.llm_service - INFO - Received user prompt: Hello how are you
+2025-09-11 21:48:06,607 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:48:07,690 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:48:07,691 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:48:07,692 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "I am doing well, thank you for asking! How can I help you today?"
+}
+2025-09-11 21:48:07,692 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': 'I am doing well, thank you for asking! How can I help you today?'}
+2025-09-11 21:48:07,700 - root - INFO - Received /manual-command request: Command='speak', Text='I am doing well, thank you for asking! How can I help you today?', Emotion='Neutral'
+2025-09-11 21:48:07,793 - root - INFO - No exact cache hit for Neutral\9f8f6561bc5172e2b8636dd7e13976c7ca411ef99e4a6e735b524770a9a5d058.mp3. Checking semantic cache...
+2025-09-11 21:48:16,378 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 21:53:54,011 - root - INFO - Received conversation request: Hi hello how are you
+2025-09-11 21:53:54,011 - services.llm_service - INFO - Received user prompt: Hi hello how are you
+2025-09-11 21:53:54,012 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 21:53:56,309 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 21:53:56,311 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 21:53:56,311 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "Hello! I'm doing well, thank you for asking. How can I help you today?"
+}
+2025-09-11 21:53:56,311 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': "Hello! I'm doing well, thank you for asking. How can I help you today?"}
+2025-09-11 21:53:56,317 - root - INFO - Received /manual-command request: Command='speak', Text='Hello! I'm doing well, thank you for asking. How can I help you today?', Emotion='Neutral'
+2025-09-11 21:53:56,397 - root - INFO - No exact cache hit for Neutral\fc6cc70b0f7057b54e4bf11c13380fddfbb8b93d3bd0afb8fc0105b401698ac8.mp3. Checking semantic cache...
+2025-09-11 21:54:04,680 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-11 21:54:12,470 - services.cache_manager - WARNING - Semantic match found but no valid audio data available
+2025-09-11 21:54:12,470 - root - INFO - No semantic cache hit for Hello! I'm doing well, thank you for asking. How can I help you today?, emotion: Neutral. Generating new speech...
+2025-09-11 21:54:12,471 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=70
+2025-09-11 21:54:13,644 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 21:54:13,645 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 21:54:13,645 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'Hello! I'm doing well, thank you for asking. How c...'
+2025-09-11 21:54:13,954 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Neutral\fc6cc70b0f7057b54e4bf11c13380fddfbb8b93d3bd0afb8fc0105b401698ac8.mp3
+2025-09-11 21:54:13,955 - root - INFO - Manual 'speak' command for 'Hello! I'm doing well, thank you for asking. How can I help you today?' took 17.64 seconds. Cache hit type: generated
+2025-09-11 22:02:33,372 - root - INFO - Received conversation request: Complete details on the TTS
+2025-09-11 22:02:33,372 - services.llm_service - INFO - Received user prompt: Complete details on the TTS
+2025-09-11 22:02:33,373 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 22:02:36,021 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 22:02:36,023 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 22:02:36,024 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "Okay! To provide complete details on TTS (Text-to-Speech), could you please specify what aspects you're most interested in? For example, are you looking for information on how TTS works, different TTS technologies, available APIs, or something else?"
+}
+2025-09-11 22:02:36,024 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': "Okay! To provide complete details on TTS (Text-to-Speech), could you please specify what aspects you're most interested in? For example, are you looking for information on how TTS works, different TTS technologies, available APIs, or something else?"}
+2025-09-11 22:02:36,031 - root - INFO - Received /manual-command request: Command='speak', Text='Okay! To provide complete details on TTS (Text-to-Speech), could you please specify what aspects you're most interested in? For example, are you looking for information on how TTS works, different TTS technologies, available APIs, or something else?', Emotion='Neutral'
+2025-09-11 22:02:36,032 - root - INFO - No exact cache hit for Neutral\7e0b4d61b320b427ee77fe5b5e83c7d6ef20d695d23b19548131b4dc2d5fe8df.mp3. Checking semantic cache...
+2025-09-11 22:02:36,070 - root - INFO - No semantic cache hit for Okay! To provide complete details on TTS (Text-to-Speech), could you please specify what aspects you're most interested in? For example, are you looking for information on how TTS works, different TTS technologies, available APIs, or something else?, emotion: Neutral. Generating new speech...
+2025-09-11 22:02:36,070 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=249
+2025-09-11 22:02:37,148 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 22:02:37,150 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 22:02:37,150 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'Okay! To provide complete details on TTS (Text-to-...'
+2025-09-11 22:02:37,305 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Neutral\7e0b4d61b320b427ee77fe5b5e83c7d6ef20d695d23b19548131b4dc2d5fe8df.mp3
+2025-09-11 22:02:37,305 - root - INFO - Manual 'speak' command for 'Okay! To provide complete details on TTS (Text-to-Speech), could you please specify what aspects you're most interested in? For example, are you looking for information on how TTS works, different TTS technologies, available APIs, or something else?' took 1.27 seconds. Cache hit type: generated
+2025-09-11 22:08:59,430 - root - INFO - Received conversation request: Hello
+2025-09-11 22:08:59,430 - services.llm_service - INFO - Received user prompt: Hello
+2025-09-11 22:08:59,430 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 22:09:01,733 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 22:09:01,734 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 22:09:01,735 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "Hello there! How can I help you today?"
+}
+2025-09-11 22:09:01,735 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': 'Hello there! How can I help you today?'}
+2025-09-11 22:09:01,741 - root - INFO - Received /manual-command request: Command='speak', Text='Hello there! How can I help you today?', Emotion='Neutral'
+2025-09-11 22:09:01,742 - root - INFO - No exact cache hit for Neutral\6c4096252383fa26fdf73d4d7af9c39a49afa564759c7cf317d18f394bce5707.mp3. Checking semantic cache...
+2025-09-11 22:09:01,758 - root - INFO - No semantic cache hit for Hello there! How can I help you today?, emotion: Neutral. Generating new speech...
+2025-09-11 22:09:01,759 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=38
+2025-09-11 22:09:02,875 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 22:09:02,875 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 22:09:02,876 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'Hello there! How can I help you today?...'
+2025-09-11 22:09:03,062 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Neutral\6c4096252383fa26fdf73d4d7af9c39a49afa564759c7cf317d18f394bce5707.mp3
+2025-09-11 22:09:03,063 - root - INFO - Manual 'speak' command for 'Hello there! How can I help you today?' took 1.32 seconds. Cache hit type: generated
+2025-09-11 22:09:19,116 - root - INFO - Received conversation request: How are you
+2025-09-11 22:09:19,117 - services.llm_service - INFO - Received user prompt: How are you
+2025-09-11 22:09:19,117 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-11 22:09:21,497 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-11 22:09:21,498 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-11 22:09:21,499 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "I am functioning as intended. Thank you for asking!"
+}
+2025-09-11 22:09:21,499 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': 'I am functioning as intended. Thank you for asking!'}
+2025-09-11 22:09:21,504 - root - INFO - Received /manual-command request: Command='speak', Text='I am functioning as intended. Thank you for asking!', Emotion='Neutral'
+2025-09-11 22:09:21,506 - root - INFO - No exact cache hit for Neutral\eaf66419c0baaf3118f694ab76cbf7bd9bc36707de2e5c20956089298bde92bc.mp3. Checking semantic cache...
+2025-09-11 22:09:21,523 - root - INFO - No semantic cache hit for I am functioning as intended. Thank you for asking!, emotion: Neutral. Generating new speech...
+2025-09-11 22:09:21,524 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=51
+2025-09-11 22:09:22,702 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-11 22:09:22,703 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-11 22:09:22,703 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'I am functioning as intended. Thank you for asking...'
+2025-09-11 22:09:22,955 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Neutral\eaf66419c0baaf3118f694ab76cbf7bd9bc36707de2e5c20956089298bde92bc.mp3
+2025-09-11 22:09:22,956 - root - INFO - Manual 'speak' command for 'I am functioning as intended. Thank you for asking!' took 1.45 seconds. Cache hit type: generated
+2025-09-11 22:25:23 | INFO     | utils.logger_config       | setup_logging        | Line:74   | ================================================================================
+2025-09-11 22:25:23 | INFO     | utils.logger_config       | setup_logging        | Line:75   | LOGGING SYSTEM INITIALIZED
+2025-09-11 22:25:23 | INFO     | utils.logger_config       | setup_logging        | Line:76   | Log directory: D:\@White Mastery Systems\Demo on cache\logs
+2025-09-11 22:25:23 | INFO     | utils.logger_config       | setup_logging        | Line:77   | Application started at: 2025-09-11 22:25:23
+2025-09-11 22:25:23 | INFO     | utils.logger_config       | setup_logging        | Line:78   | Available log files:
+2025-09-11 22:25:23 | INFO     | utils.logger_config       | setup_logging        | Line:80   |   - application: logs\application.log
+2025-09-11 22:25:23 | INFO     | utils.logger_config       | setup_logging        | Line:80   |   - api_calls: logs\api_calls.log
+2025-09-11 22:25:23 | INFO     | utils.logger_config       | setup_logging        | Line:80   |   - cache_operations: logs\cache_operations.log
+2025-09-11 22:25:23 | INFO     | utils.logger_config       | setup_logging        | Line:80   |   - voice_operations: logs\voice_operations.log
+2025-09-11 22:25:23 | INFO     | utils.logger_config       | setup_logging        | Line:80   |   - errors: logs\errors.log
+2025-09-11 22:25:23 | INFO     | utils.logger_config       | setup_logging        | Line:81   | ================================================================================
+2025-09-11 22:25:23 | DEBUG    | urllib3.connectionpool    | _new_conn            | Line:1049 | Starting new HTTPS connection (1): us.i.posthog.com:443
+2025-09-11 22:25:25 | DEBUG    | urllib3.connectionpool    | _make_request        | Line:544  | https://us.i.posthog.com:443 "POST /batch/ HTTP/1.1" 200 15
+2025-09-11 22:25:40 | INFO     | utils.logger_config       | setup_logging        | Line:74   | ================================================================================
+2025-09-11 22:25:40 | INFO     | utils.logger_config       | setup_logging        | Line:75   | LOGGING SYSTEM INITIALIZED
+2025-09-11 22:25:40 | INFO     | utils.logger_config       | setup_logging        | Line:76   | Log directory: D:\@White Mastery Systems\Demo on cache\logs
+2025-09-11 22:25:40 | INFO     | utils.logger_config       | setup_logging        | Line:77   | Application started at: 2025-09-11 22:25:40
+2025-09-11 22:25:40 | INFO     | utils.logger_config       | setup_logging        | Line:78   | Available log files:
+2025-09-11 22:25:40 | INFO     | utils.logger_config       | setup_logging        | Line:80   |   - application: logs\application.log
+2025-09-11 22:25:40 | INFO     | utils.logger_config       | setup_logging        | Line:80   |   - api_calls: logs\api_calls.log
+2025-09-11 22:25:40 | INFO     | utils.logger_config       | setup_logging        | Line:80   |   - cache_operations: logs\cache_operations.log
+2025-09-11 22:25:40 | INFO     | utils.logger_config       | setup_logging        | Line:80   |   - voice_operations: logs\voice_operations.log
+2025-09-11 22:25:40 | INFO     | utils.logger_config       | setup_logging        | Line:80   |   - errors: logs\errors.log
+2025-09-11 22:25:40 | INFO     | utils.logger_config       | setup_logging        | Line:81   | ================================================================================
+2025-09-11 22:25:40 | DEBUG    | urllib3.connectionpool    | _new_conn            | Line:1049 | Starting new HTTPS connection (1): us.i.posthog.com:443
+2025-09-11 22:25:41 | DEBUG    | urllib3.connectionpool    | _make_request        | Line:544  | https://us.i.posthog.com:443 "POST /batch/ HTTP/1.1" 200 15
+2025-09-12 10:05:35,997 - root - INFO - Received conversation request: Hello how are you
+2025-09-12 10:05:35,999 - services.llm_service - INFO - Received user prompt: Hello how are you
+2025-09-12 10:05:35,999 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-12 10:05:36,845 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-12 10:05:36,846 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-12 10:05:36,847 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "I'm functioning as intended. How can I help you today?"
+}
+2025-09-12 10:05:36,847 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': "I'm functioning as intended. How can I help you today?"}
+2025-09-12 10:05:36,854 - root - INFO - Received /manual-command request: Command='speak', Text='I'm functioning as intended. How can I help you today?', Emotion='Neutral'
+2025-09-12 10:05:37,063 - root - INFO - No exact cache hit for Neutral\f94454b6c31a62785f4a9b1b7a343fa1c963f4b0c4106a697e4942a9769aac81.mp3. Checking semantic cache...
+2025-09-12 10:06:12,474 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-12 10:06:16,653 - root - INFO - No semantic cache hit for I'm functioning as intended. How can I help you today?, emotion: Neutral. Generating new speech...
+2025-09-12 10:06:16,654 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text_length=54
+2025-09-12 10:06:17,773 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-12 10:06:17,785 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-12 10:06:17,785 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'I'm functioning as intended. How can I help you to...'
+2025-09-12 10:06:18,052 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Neutral\f94454b6c31a62785f4a9b1b7a343fa1c963f4b0c4106a697e4942a9769aac81.mp3
+2025-09-12 10:06:18,052 - root - INFO - Manual 'speak' command for 'I'm functioning as intended. How can I help you today?' took 41.20 seconds. Cache hit type: generated
+2025-09-12 10:11:33,935 - root - INFO - Received conversation request: Hello
+2025-09-12 10:11:33,935 - services.llm_service - INFO - Received user prompt: Hello
+2025-09-12 10:11:33,936 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-12 10:11:35,899 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-12 10:11:35,900 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-12 10:11:35,901 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "Hello there! How can I help you today?"
+}
+2025-09-12 10:11:35,901 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': 'Hello there! How can I help you today?'}
+2025-09-12 10:11:35,908 - root - INFO - Received /manual-command request: Command='speak', Text='Hello there! How can I help you today?', Emotion='Neutral'
+2025-09-12 10:11:35,986 - root - INFO - No exact cache hit for Neutral\6c4096252383fa26fdf73d4d7af9c39a49afa564759c7cf317d18f394bce5707.mp3. Checking semantic cache...
+2025-09-12 10:11:43,843 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-12 10:11:47,743 - services.cache_manager - INFO - Semantic cache hit from Redis: ./audio_cache\Neutral\9854c0b4-2a97-422b-a466-9fd01df61639.mp3
+2025-09-12 10:11:47,744 - root - INFO - Semantic cache hit for text: Hello there! How can I help you today?, emotion: Neutral. Found audio: ./audio_cache\Neutral\9854c0b4-2a97-422b-a466-9fd01df61639.mp3
+2025-09-12 10:11:47,753 - root - INFO - Manual 'speak' command for 'Hello there! How can I help you today?' took 11.84 seconds. Cache hit type: semantic
+2025-09-12 10:17:12,356 - root - INFO - Received conversation request: Hello
+2025-09-12 10:17:12,357 - services.llm_service - INFO - Received user prompt: Hello
+2025-09-12 10:17:12,357 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-12 10:17:14,335 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-12 10:17:14,337 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-12 10:17:14,338 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "Hello there! How can I help you today?"
+}
+2025-09-12 10:17:14,338 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': 'Hello there! How can I help you today?'}
+2025-09-12 10:17:14,344 - root - INFO - Received /manual-command request: Command='speak', Text='Hello there! How can I help you today?', Emotion='Neutral'
+2025-09-12 10:17:14,414 - root - INFO - No exact cache hit for Neutral\6c4096252383fa26fdf73d4d7af9c39a49afa564759c7cf317d18f394bce5707.mp3. Checking semantic cache...
+2025-09-12 10:17:22,944 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-12 10:17:26,851 - services.cache_manager - INFO - Semantic cache hit from Redis: ./audio_cache\Neutral\9854c0b4-2a97-422b-a466-9fd01df61639.mp3
+2025-09-12 10:17:26,851 - root - INFO - Semantic cache hit for text: Hello there! How can I help you today?, emotion: Neutral. Found audio: ./audio_cache\Neutral\9854c0b4-2a97-422b-a466-9fd01df61639.mp3
+2025-09-12 10:17:26,862 - root - INFO - Manual 'speak' command for 'Hello there! How can I help you today?' took 12.52 seconds. Cache hit type: semantic
+2025-09-12 10:17:37,663 - root - INFO - Received conversation request: Services offered by Deepgram
+2025-09-12 10:17:37,663 - services.llm_service - INFO - Received user prompt: Services offered by Deepgram
+2025-09-12 10:17:37,663 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-12 10:17:38,596 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-12 10:17:38,598 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-12 10:17:38,598 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "Deepgram offers a suite of speech-to-text and audio intelligence services. Would you like me to elaborate on specific services, such as transcription, summarization, or diarization?"
+}
+2025-09-12 10:17:38,598 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': 'Deepgram offers a suite of speech-to-text and audio intelligence services. Would you like me to elaborate on specific services, such as transcription, summarization, or diarization?'}
+2025-09-12 10:17:38,605 - root - INFO - Received /manual-command request: Command='speak', Text='Deepgram offers a suite of speech-to-text and audio intelligence services. Would you like me to elaborate on specific services, such as transcription, summarization, or diarization?', Emotion='Neutral'
+2025-09-12 10:17:38,607 - root - INFO - No exact cache hit for Neutral\06f0eab0f7facc3e0567105441924fd02dd1d8a834bb314e5686d7632828791d.mp3. Checking semantic cache...
+2025-09-12 10:17:38,640 - root - INFO - No semantic cache hit for Deepgram offers a suite of speech-to-text and audio intelligence services. Would you like me to elaborate on specific services, such as transcription, summarization, or diarization?, emotion: Neutral. Generating new speech...
+2025-09-12 10:17:38,640 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text='Deepgram offers a suite of speech-to-text and audi...', emotion=Neutral
+2025-09-12 10:17:39,798 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3&container=mp3&sample_rate=22050 "HTTP/1.1 400 Bad Request"
+2025-09-12 10:17:39,800 - services.tts_service - ERROR - Deepgram API error: DeepgramApiError: Failed to deserialize query parameters: unknown variant `mp3`, expected one of `wav`, `ogg`, `none` (Status: 400)
+2025-09-12 10:17:39,800 - services.tts_service - ERROR - API error type: <class 'deepgram.clients.common.v1.errors.DeepgramApiError'>
+2025-09-12 10:17:39,800 - services.tts_service - INFO - Generated dummy WAV audio: 88244 bytes, 2.0s duration for text: 'Deepgram offers a suite of speech-to-text and audi...'
+2025-09-12 10:17:40,101 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Neutral\06f0eab0f7facc3e0567105441924fd02dd1d8a834bb314e5686d7632828791d.mp3
+2025-09-12 10:17:40,101 - root - INFO - Manual 'speak' command for 'Deepgram offers a suite of speech-to-text and audio intelligence services. Would you like me to elaborate on specific services, such as transcription, summarization, or diarization?' took 1.50 seconds. Cache hit type: generated
+2025-09-12 10:52:45,226 - root - INFO - Received conversation request: I am Dhiwin
+2025-09-12 10:52:45,227 - services.llm_service - INFO - Received user prompt: I am Dhiwin
+2025-09-12 10:52:45,227 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-12 10:52:47,250 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-12 10:52:47,252 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-12 10:52:47,252 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Neutral",
+  "response_text": "Hello Dhiwin, it's nice to meet you."
+}
+2025-09-12 10:52:47,253 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Neutral', 'response_text': "Hello Dhiwin, it's nice to meet you."}
+2025-09-12 10:52:47,259 - root - INFO - Received /manual-command request: Command='speak', Text='Hello Dhiwin, it's nice to meet you.', Emotion='Neutral'
+2025-09-12 10:52:47,324 - root - INFO - No exact cache hit for Neutral\af91e10ec326d92baa4348fca6b2ba4c9240f553866cec8aadbadf2181bcf17e.mp3. Checking semantic cache...
+2025-09-12 10:53:15,014 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-12 10:53:19,485 - root - INFO - No semantic cache hit for Hello Dhiwin, it's nice to meet you., emotion: Neutral. Generating new speech...
+2025-09-12 10:53:19,486 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-asteria-en, text='Hello Dhiwin, it's nice to meet you....', emotion=Neutral
+2025-09-12 10:53:20,656 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-asteria-en&encoding=mp3 "HTTP/1.1 200 OK"
+2025-09-12 10:53:20,860 - services.tts_service - INFO - Read 11912 bytes from stream.read()
+2025-09-12 10:53:20,861 - services.tts_service - INFO - Successfully generated speech with Deepgram for text: 'Hello Dhiwin, it's nice to meet you.' with emotion: 'Neutral' (Size: 11912 bytes)
+2025-09-12 10:53:21,097 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Neutral\af91e10ec326d92baa4348fca6b2ba4c9240f553866cec8aadbadf2181bcf17e.mp3
+2025-09-12 10:53:21,097 - root - INFO - Manual 'speak' command for 'Hello Dhiwin, it's nice to meet you.' took 33.84 seconds. Cache hit type: generated
+2025-09-12 10:54:40,610 - root - INFO - Received conversation request: I got placed in Amazon
+2025-09-12 10:54:40,610 - services.llm_service - INFO - Received user prompt: I got placed in Amazon
+2025-09-12 10:54:40,611 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-12 10:54:41,361 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-12 10:54:41,363 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-12 10:54:41,363 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Excited",
+  "response_text": "That's fantastic news! Congratulations on getting placed at Amazon!"
+}
+2025-09-12 10:54:41,364 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Excited', 'response_text': "That's fantastic news! Congratulations on getting placed at Amazon!"}
+2025-09-12 10:54:41,371 - root - INFO - Received /manual-command request: Command='speak', Text='That's fantastic news! Congratulations on getting placed at Amazon!', Emotion='Excited'
+2025-09-12 10:54:41,373 - root - INFO - No exact cache hit for Excited\b29e2903e2423205bf3cd629af723ab6bf5582a787fc138872e27352e7973d88.mp3. Checking semantic cache...
+2025-09-12 10:54:41,395 - root - INFO - No semantic cache hit for That's fantastic news! Congratulations on getting placed at Amazon!, emotion: Excited. Generating new speech...
+2025-09-12 10:54:41,395 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-luna-en, text='That's fantastic news! Congratulations on getting ...', emotion=Excited
+2025-09-12 10:54:42,577 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-luna-en&encoding=mp3 "HTTP/1.1 200 OK"
+2025-09-12 10:54:42,832 - services.tts_service - INFO - Read 27899 bytes from stream.read()
+2025-09-12 10:54:42,832 - services.tts_service - INFO - Successfully generated speech with Deepgram for text: 'That's fantastic news! Congratulations on getting placed at Amazon!' with emotion: 'Excited' (Size: 27899 bytes)
+2025-09-12 10:54:43,445 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Excited\b29e2903e2423205bf3cd629af723ab6bf5582a787fc138872e27352e7973d88.mp3
+2025-09-12 10:54:43,445 - root - INFO - Manual 'speak' command for 'That's fantastic news! Congratulations on getting placed at Amazon!' took 2.07 seconds. Cache hit type: generated
+2025-09-12 10:54:59,636 - root - INFO - Received conversation request: I got placed in amazon
+2025-09-12 10:54:59,636 - services.llm_service - INFO - Received user prompt: I got placed in amazon
+2025-09-12 10:54:59,637 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-12 10:55:01,524 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-12 10:55:01,525 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-12 10:55:01,525 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Excited",
+  "response_text": "That's fantastic news! Congratulations on getting placed at Amazon!"
+}
+2025-09-12 10:55:01,526 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Excited', 'response_text': "That's fantastic news! Congratulations on getting placed at Amazon!"}
+2025-09-12 10:55:01,534 - root - INFO - Received /manual-command request: Command='speak', Text='That's fantastic news! Congratulations on getting placed at Amazon!', Emotion='Excited'
+2025-09-12 10:55:01,535 - root - INFO - Exact cache hit for key: Excited\b29e2903e2423205bf3cd629af723ab6bf5582a787fc138872e27352e7973d88.mp3
+2025-09-12 10:55:01,549 - root - INFO - Manual 'speak' command for 'That's fantastic news! Congratulations on getting placed at Amazon!' took 0.01 seconds. Cache hit type: exact
+2025-09-12 11:42:03,354 - root - INFO - Received conversation request: I got onboarding mail from amazon
+2025-09-12 11:42:03,355 - services.llm_service - INFO - Received user prompt: I got onboarding mail from amazon
+2025-09-12 11:42:03,355 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-12 11:42:05,372 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-12 11:42:05,373 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-12 11:42:05,374 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Excited",
+  "response_text": "That's fantastic! Congratulations on getting the onboarding mail from Amazon. Wishing you all the best for your new journey!"
+}
+2025-09-12 11:42:05,374 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Excited', 'response_text': "That's fantastic! Congratulations on getting the onboarding mail from Amazon. Wishing you all the best for your new journey!"}
+2025-09-12 11:42:05,382 - root - INFO - Received /manual-command request: Command='speak', Text='That's fantastic! Congratulations on getting the onboarding mail from Amazon. Wishing you all the best for your new journey!', Emotion='Excited'
+2025-09-12 11:42:05,398 - root - INFO - No exact cache hit for Excited\447fc79bbbc15ee2dbbb4b0aba4eae68b952c3d28d2cbada473a8e3b85022f10.mp3. Checking semantic cache...
+2025-09-12 11:42:05,419 - root - INFO - No semantic cache hit for That's fantastic! Congratulations on getting the onboarding mail from Amazon. Wishing you all the best for your new journey!, emotion: Excited. Generating new speech...
+2025-09-12 11:42:05,419 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-luna-en, text='That's fantastic! Congratulations on getting the o...', emotion=Excited
+2025-09-12 11:42:06,658 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-luna-en&encoding=mp3 "HTTP/1.1 200 OK"
+2025-09-12 11:42:06,899 - services.tts_service - INFO - Read 38400 bytes from stream.read()
+2025-09-12 11:42:06,899 - services.tts_service - INFO - Successfully generated speech with Deepgram for text: 'That's fantastic! Congratulations on getting the onboarding mail from Amazon. Wishing you all the best for your new journey!' with emotion: 'Excited' (Size: 38400 bytes)
+2025-09-12 11:42:07,128 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Excited\447fc79bbbc15ee2dbbb4b0aba4eae68b952c3d28d2cbada473a8e3b85022f10.mp3
+2025-09-12 11:42:07,129 - root - INFO - Manual 'speak' command for 'That's fantastic! Congratulations on getting the onboarding mail from Amazon. Wishing you all the best for your new journey!' took 1.75 seconds. Cache hit type: generated
+2025-09-12 11:42:40,070 - root - INFO - Received conversation request: I got onboarded in amazon
+2025-09-12 11:42:40,070 - services.llm_service - INFO - Received user prompt: I got onboarded in amazon
+2025-09-12 11:42:40,070 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-12 11:42:40,958 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-12 11:42:40,960 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-12 11:42:40,960 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Excited",
+  "response_text": "That's fantastic news! Congratulations on joining Amazon, I hope you have an amazing experience."
+}
+2025-09-12 11:42:40,960 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Excited', 'response_text': "That's fantastic news! Congratulations on joining Amazon, I hope you have an amazing experience."}
+2025-09-12 11:42:40,968 - root - INFO - Received /manual-command request: Command='speak', Text='That's fantastic news! Congratulations on joining Amazon, I hope you have an amazing experience.', Emotion='Excited'
+2025-09-12 11:42:40,969 - root - INFO - No exact cache hit for Excited\581d9d8584a8c06f76cb405a479fa79f3c7b2789a47e85e7b82db31053ab280e.mp3. Checking semantic cache...
+2025-09-12 11:42:41,004 - root - INFO - No semantic cache hit for That's fantastic news! Congratulations on joining Amazon, I hope you have an amazing experience., emotion: Excited. Generating new speech...
+2025-09-12 11:42:41,004 - services.tts_service - INFO - Generating speech with Deepgram: model=aura-luna-en, text='That's fantastic news! Congratulations on joining ...', emotion=Excited
+2025-09-12 11:42:42,204 - httpx - INFO - HTTP Request: POST https://api.deepgram.com/v1/speak?model=aura-luna-en&encoding=mp3 "HTTP/1.1 200 OK"
+2025-09-12 11:42:42,464 - services.tts_service - INFO - Read 35108 bytes from stream.read()
+2025-09-12 11:42:42,464 - services.tts_service - INFO - Successfully generated speech with Deepgram for text: 'That's fantastic news! Congratulations on joining Amazon, I hope you have an amazing experience.' with emotion: 'Excited' (Size: 35108 bytes)
+2025-09-12 11:42:42,958 - root - INFO - Generated new speech and saved to cache: ./audio_cache\Excited\581d9d8584a8c06f76cb405a479fa79f3c7b2789a47e85e7b82db31053ab280e.mp3
+2025-09-12 11:42:42,959 - root - INFO - Manual 'speak' command for 'That's fantastic news! Congratulations on joining Amazon, I hope you have an amazing experience.' took 1.99 seconds. Cache hit type: generated
+2025-09-12 11:43:58,679 - root - INFO - Received conversation request: i got in amazon
+2025-09-12 11:43:58,680 - services.llm_service - INFO - Received user prompt: i got in amazon
+2025-09-12 11:43:58,680 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-09-12 11:43:59,534 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-001:generateContent "HTTP/1.1 200 OK"
+2025-09-12 11:43:59,536 - google_genai.models - INFO - AFC remote call 1 is done.
+2025-09-12 11:43:59,536 - services.llm_service - INFO - LLM raw response: {
+  "emotion": "Excited",
+  "response_text": "That's fantastic news! Congratulations on getting into Amazon!"
+}
+2025-09-12 11:43:59,537 - services.llm_service - INFO - Parsed LLM response: {'emotion': 'Excited', 'response_text': "That's fantastic news! Congratulations on getting into Amazon!"}
+2025-09-12 11:43:59,546 - root - INFO - Received /manual-command request: Command='speak', Text='That's fantastic news! Congratulations on getting into Amazon!', Emotion='Excited'
+2025-09-12 11:43:59,548 - root - INFO - No exact cache hit for Excited\00892839b6948bf82c9b5dd3af25f92ac90dae85a487a1c55490616f25d87b99.mp3. Checking semantic cache...
+2025-09-12 11:43:59,863 - services.cache_manager - INFO - Semantic cache hit from Redis: ./audio_cache\Excited\14fc160b-b836-49a1-b045-aec3926dca7b.mp3
+2025-09-12 11:43:59,864 - root - INFO - Semantic cache hit for text: That's fantastic news! Congratulations on getting into Amazon!, emotion: Excited. Found audio: ./audio_cache\Excited\14fc160b-b836-49a1-b045-aec3926dca7b.mp3
+2025-09-12 11:43:59,875 - root - INFO - Manual 'speak' command for 'That's fantastic news! Congratulations on getting into Amazon!' took 0.33 seconds. Cache hit type: semantic

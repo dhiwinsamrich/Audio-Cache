@@ -1,0 +1,70 @@
+Hello, I need to build a Python-based conversational AI application with an intelligent audio caching system.
+
+**Project Goal:**
+Create a system where a Large Language Model (LLM) generates a response that includes both text and an associated emotion. This response is then converted to speech using a Text-to-Speech (TTS) service that respects the emotion. The system must cache the generated audio files to avoid redundant TTS API calls. The caching logic should be based on both the text content and the emotion.
+
+**Core Requirements:**
+
+1.  **Technology Stack:**
+    * Language: Python 3.10+
+    * Framework: Use FastAPI for a simple web server endpoint.
+    * LLM: Use the `google-generativeai` library for Gemini.
+    * TTS: Use a placeholder for a TTS library like `elevenlabs` or Google Cloud TTS. We will implement a dummy function for now.
+    * Caching: Implement a simple file-based cache in a directory named `./audio_cache`.
+
+2.  **File Structure:**
+    * `main.py`: The main FastAPI application file.
+    * `llm_service.py`: A module to handle all interactions with the LLM.
+    * `tts_service.py`: A module to handle TTS generation.
+    * `cache_manager.py`: A module to manage audio caching.
+    * `audio_cache/`: A directory to store generated `.mp3` files.
+
+3.  **Detailed Logic to Implement:**
+
+    **a. `llm_service.py`:**
+    * Create a function `get_emotional_response(user_prompt: str) -> dict`.
+    * This function should construct a detailed prompt for the LLM. The prompt must instruct the LLM to analyze the user's request and generate a response in a strict JSON format containing two keys: `emotion` and `response_text`.
+    * The list of possible emotions should be constrained, for example: `["Neutral", "Happy", "Sad", "Angry", "Surprised", "Joyful"]`.
+    * Here is the system prompt to use:
+        ```
+        You are a conversational AI assistant. Your primary function is to respond to the user in a natural and emotionally appropriate way. For every response you generate, you must first determine the most fitting emotion from the following list: ["Neutral", "Happy", "Sad", "Angry", "Surprised", "Joyful"].
+
+        You MUST format your entire output as a single, valid JSON object with two keys:
+        1. "emotion": A string representing the chosen emotion from the list.
+        2. "response_text": A string containing your conversational reply.
+
+        Do not add any text or explanations outside of this JSON object.
+
+        Example User Prompt: "Tell me a funny joke."
+        Your Expected Output:
+        {
+          "emotion": "Joyful",
+          "response_text": "Of course! Why did the scarecrow win an award? Because he was outstanding in his field!"
+        }
+        ```
+    * The function should call the LLM API, receive the response, parse the JSON string into a Python dictionary, and return it. Include error handling for invalid JSON.
+
+    **b. `cache_manager.py`:**
+    * Create a function `get_cache_key(text: str, emotion: str) -> str`. This should create a unique and filesystem-safe filename, possibly using a hash (e.g., `hashlib.sha256`). For example: `f"{hashlib.sha256(f'{text}_{emotion}'.encode()).hexdigest()}.mp3"`.
+    * Create a function `check_cache(key: str) -> str | None`. It should check if a file with the given key exists in the `./audio_cache` directory. If it exists, return the file path; otherwise, return `None`.
+    * Create a function `save_to_cache(key: str, audio_data: bytes)`. This function will write the audio data to a file in the `./audio_cache` directory with the given key as the filename.
+
+    **c. `tts_service.py`:**
+    * Create a placeholder function `generate_speech(text: str, emotion: str) -> bytes`.
+    * For now, this function can just print a message like `f"--- Generating speech for text: '{text}' with emotion: '{emotion}' ---"` and return some dummy byte data. This will simulate the TTS API call. In a real implementation, this would call the TTS provider's API, possibly using SSML to set the tone based on the emotion.
+
+    **d. `main.py`:**
+    * Set up a FastAPI app.
+    * Create a POST endpoint, e.g., `/conversation`. It should accept a simple JSON body like `{"prompt": "user's message here"}`.
+    * Inside the endpoint, implement the main application flow:
+        1.  Call `llm_service.get_emotional_response()` with the user's prompt.
+        2.  Extract `emotion` and `response_text` from the dictionary.
+        3.  Call `cache_manager.get_cache_key()` to create the unique key.
+        4.  Call `cache_manager.check_cache()` with the key.
+        5.  **If a file path is returned (cache hit):** Return a JSON response indicating a cache hit and the file path. E.g., `{"status": "success_from_cache", "audio_file": path}`.
+        6.  **If `None` is returned (cache miss):**
+            * Call `tts_service.generate_speech()` with the text and emotion to get the audio data.
+            * Call `cache_manager.save_to_cache()` to store the new audio data.
+            * Return a JSON response indicating a new file was generated. E.g., `{"status": "success_generated_new", "audio_file": new_path}`.
+
+Please generate the code for these four files based on the described logic.

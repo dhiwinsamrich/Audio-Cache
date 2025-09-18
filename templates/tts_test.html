@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TTS Test Page</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; }
+        .test-container { border: 1px solid #ddd; border-radius: 5px; padding: 20px; margin-bottom: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input[type=text], select { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; }
+        button { background-color: #4CAF50; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; margin-right: 10px; }
+        button:hover { background-color: #45a049; }
+        button:disabled { background-color: #cccccc; cursor: not-allowed; }
+        .result { margin-top: 20px; padding: 15px; background-color: #f9f9f9; border-radius: 4px; }
+        .audio-player { margin-top: 10px; width: 100%; }
+        .status { padding: 10px; margin-bottom: 10px; border-radius: 4px; }
+        .success { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .error { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        .info { background-color: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }
+    </style>
+</head>
+<body>
+    <h1>TTS Test Interface</h1>
+    
+    <div class="test-container">
+        <h3>Test Text-to-Speech</h3>
+        
+        <form id="tts-form">
+            <div class="form-group">
+                <label for="text-input">Text to speak:</label>
+                <input type="text" id="text-input" name="text" value="Hello! This is a test of the text-to-speech system." required>
+            </div>
+            
+            <div class="form-group">
+                <label for="emotion-select">Emotion:</label>
+                <select id="emotion-select" name="emotion">
+                    <option value="Neutral">Neutral</option>
+                    <option value="Happy">Happy</option>
+                    <option value="Sad">Sad</option>
+                    <option value="Angry">Angry</option>
+                    <option value="Surprised">Surprised</option>
+                    <option value="Joyful">Joyful</option>
+                    <option value="Excited">Excited</option>
+                    <option value="Confused">Confused</option>
+                </select>
+            </div>
+            
+            <button type="submit" id="speak-btn">Generate Speech</button>
+            <button type="button" id="llm-test-btn">Test LLM + TTS</button>
+        </form>
+        
+        <div id="status-container"></div>
+        
+        <div class="result" id="result-container" style="display: none;">
+            <h4>Result:</h4>
+            <p><strong>Text:</strong> <span id="result-text"></span></p>
+            <p><strong>Emotion:</strong> <span id="result-emotion"></span></p>
+            <p><strong>Cache Status:</strong> <span id="result-status"></span></p>
+            <audio id="audio-player" class="audio-player" controls></audio>
+        </div>
+    </div>
+    
+    <div class="test-container">
+        <h3>Sample Test Cases</h3>
+        <button type="button" onclick="testCase('Hello world!', 'Happy')">Test Happy</button>
+        <button type="button" onclick="testCase('I am feeling sad today.', 'Sad')">Test Sad</button>
+        <button type="button" onclick="testCase('This is amazing!', 'Excited')">Test Excited</button>
+        <button type="button" onclick="testCase('I do not understand.', 'Confused')">Test Confused</button>
+    </div>
+    
+    <script>
+        const form = document.getElementById('tts-form');
+        const speakBtn = document.getElementById('speak-btn');
+        const llmTestBtn = document.getElementById('llm-test-btn');
+        const statusContainer = document.getElementById('status-container');
+        const resultContainer = document.getElementById('result-container');
+        
+        function showStatus(message, type = 'info') {
+            statusContainer.innerHTML = `<div class="status ${type}">${message}</div>`;
+        }
+        
+        function showResult(data) {
+            document.getElementById('result-text').textContent = data.text || data.response_text || '';
+            document.getElementById('result-emotion').textContent = data.emotion || '';
+            document.getElementById('result-status').textContent = data.status || '';
+            
+            if (data.audio_base64) {
+                const audioPlayer = document.getElementById('audio-player');
+                audioPlayer.src = `data:audio/mpeg;base64,${data.audio_base64}`;
+                audioPlayer.load();
+                
+                // Auto-play the audio
+                audioPlayer.play().catch(e => {
+                    console.log('Auto-play prevented:', e.message);
+                    showStatus('Audio generated successfully! Click play to listen.', 'success');
+                });
+            }
+            
+            resultContainer.style.display = 'block';
+        }
+        
+        // Test direct TTS
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const text = document.getElementById('text-input').value;
+            const emotion = document.getElementById('emotion-select').value;
+            
+            showStatus('Generating speech...', 'info');
+            speakBtn.disabled = true;
+            
+            try {
+                const formData = new FormData();
+                formData.append('text', text);
+                formData.append('emotion', emotion);
+                
+                const response = await fetch('/speak-test', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    showStatus('Speech generated successfully!', 'success');
+                    showResult(data);
+                } else {
+                    showStatus(`Error: ${data.error}`, 'error');
+                }
+            } catch (error) {
+                showStatus(`Network error: ${error.message}`, 'error');
+            } finally {
+                speakBtn.disabled = false;
+            }
+        });
+        
+        // Test LLM + TTS
+        llmTestBtn.addEventListener('click', async () => {
+            const text = document.getElementById('text-input').value;
+            
+            showStatus('Processing with LLM and generating speech...', 'info');
+            llmTestBtn.disabled = true;
+            
+            try {
+                // First get LLM response
+                const llmResponse = await fetch('/conversation', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        prompt: text,
+                        use_semantic_cache: true,
+                        similarity_threshold: 0.9
+                    }),
+                });
+                
+                const llmData = await llmResponse.json();
+                
+                if (!llmData.success) {
+                    showStatus(`LLM Error: ${llmData.error}`, 'error');
+                    return;
+                }
+                
+                // Then generate TTS
+                const formData = new FormData();
+                formData.append('command', 'speak');
+                formData.append('text', llmData.response_text);
+                formData.append('emotion', llmData.emotion);
+                
+                const ttsResponse = await fetch('/manual-command', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const ttsData = await ttsResponse.json();
+                
+                if (ttsData.success) {
+                    showStatus('LLM response generated and speech created!', 'success');
+                    showResult(ttsData);
+                } else {
+                    showStatus(`TTS Error: ${ttsData.error}`, 'error');
+                }
+            } catch (error) {
+                showStatus(`Network error: ${error.message}`, 'error');
+            } finally {
+                llmTestBtn.disabled = false;
+            }
+        });
+        
+        // Quick test cases
+        function testCase(text, emotion) {
+            document.getElementById('text-input').value = text;
+            document.getElementById('emotion-select').value = emotion;
+            form.dispatchEvent(new Event('submit'));
+        }
+    </script>
+</body>
+</html>

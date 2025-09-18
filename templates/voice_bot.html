@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voice Bot Interface</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        .voice-container { border: 1px solid #ddd; border-radius: 5px; padding: 20px; margin-bottom: 20px; }
+        .controls { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
+        button { background-color: #4CAF50; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #45a049; }
+        button:disabled { background-color: #cccccc; cursor: not-allowed; }
+        .status { margin-bottom: 15px; padding: 10px; background-color: #f0f0f0; border-radius: 4px; }
+        .conversation { height: 300px; overflow-y: auto; border: 1px solid #ddd; padding: 10px; margin-bottom: 15px; border-radius: 4px; background-color: #fafafa; }
+        .user-message { background-color: #e6f7ff; padding: 8px; border-radius: 4px; margin-bottom: 8px; }
+        .bot-message { background-color: #f0f0f0; padding: 8px; border-radius: 4px; margin-bottom: 8px; }
+        .emotion { font-style: italic; color: #666; margin-left: 10px; }
+        .cache-hit-type { font-size: 0.8em; color: #999; margin-left: 5px; }
+        .nav-links { margin-bottom: 20px; }
+        .nav-links a { margin-right: 15px; color: #4CAF50; text-decoration: none; }
+        .nav-links a:hover { text-decoration: underline; }
+        .audio-player { margin-top: 5px; width: 100%; }
+        .manual-input { display: flex; gap: 10px; }
+        .manual-input input { flex: 1; padding: 8px; border: 1px solid #ddd; border-radius: 4px; }
+        .audio-debug { font-size: 0.8em; color: #666; margin-top: 5px; }
+        .error-message { color: #d32f2f; background-color: #ffebee; padding: 5px; border-radius: 3px; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Voice Bot Interface</h1>
+    
+    <div class="nav-links">
+        <a href="/">Chat</a>
+        <a href="/upload">Speech-to-Text</a>
+        <a href="/voice">Voice Bot</a>
+    </div>
+    
+    <div class="voice-container">
+        <div class="status" id="status">Status: Inactive</div>
+        
+        <div class="controls">
+            <button id="start-btn">Start Voice Recognition</button>
+            <button id="stop-btn" disabled>Stop Voice Recognition</button>
+            <button id="speak-btn">Test: "Hello, how are you today?"</button>
+        </div>
+        
+        <div class="conversation" id="conversation">
+            <div class="bot-message">Hello! Say something to start a conversation, or use the manual input below.</div>
+        </div>
+        
+        <div class="manual-input">
+            <input type="text" id="manual-input" placeholder="Type your message here..." />
+            <button id="send-btn">Send</button>
+        </div>
+    </div>
+    
+    <script>
+        // DOM elements
+        const startBtn = document.getElementById('start-btn');
+        const stopBtn = document.getElementById('stop-btn');
+        const speakBtn = document.getElementById('speak-btn');
+        const sendBtn = document.getElementById('send-btn');
+        const manualInput = document.getElementById('manual-input');
+        const statusEl = document.getElementById('status');
+        const conversationEl = document.getElementById('conversation');
+        
+        // Add a message to the conversation
+        function addMessage(text, isUser = false, emotion = null, cacheHitType = null, audioData = null, debugInfo = null) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = isUser ? 'user-message' : 'bot-message';
+            
+            let messageText = text;
+            if (emotion && !isUser) {
+                messageText += `<span class="emotion">(${emotion})</span>`;
+            }
+            if (cacheHitType && !isUser) {
+                messageText += `<span class="cache-hit-type"> [Cache: ${cacheHitType}]</span>`;
+            }
+            
+            messageDiv.innerHTML = messageText;
+            
+            // Add debug info if provided
+            if (debugInfo && !isUser) {
+                const debugDiv = document.createElement('div');
+                debugDiv.className = 'audio-debug';
+                debugDiv.innerHTML = debugInfo;
+                messageDiv.appendChild(debugDiv);
+            }
+            
+            // Add audio player if audio data is provided
+            if (audioData && !isUser) {
+                try {
+                    // Validate base64 data
+                    if (audioData && audioData.length > 0) {
+                        const audioPlayer = document.createElement('audio');
+                        audioPlayer.controls = true;
+                        audioPlayer.className = 'audio-player';
+                        audioPlayer.preload = 'metadata';
+                        
+                        // Create proper data URL based on content
+                        let audioSrc;
+                        if (audioData.startsWith('data:')) {
+                            audioSrc = audioData;
+                        } else {
+                            // Assume it's base64 encoded audio
+                            // Try to detect format and use appropriate MIME type
+                            const audioBytes = atob(audioData.substring(0, 20)); // Decode first few bytes to check header
+                            let mimeType = 'audio/mpeg'; // Default to MP3
+                            
+                            // Check for WAV header
+                            if (audioBytes.startsWith('RIFF') && audioBytes.includes('WAVE')) {
+                                mimeType = 'audio/wav';
+                            }
+                            
+                            audioSrc = `data:${mimeType};base64,${audioData}`;
+                        }
+                        
+                        audioPlayer.src = audioSrc;
+                        
+                        // Add event listeners for debugging
+                        audioPlayer.addEventListener('loadedmetadata', () => {
+                            console.log(`Audio loaded: duration=${audioPlayer.duration}s`);
+                            if (audioPlayer.duration === 0) {
+                                const errorDiv = document.createElement('div');
+                                errorDiv.className = 'error-message';
+                                errorDiv.textContent = 'Warning: Audio has zero duration - may be corrupted';
+                                messageDiv.appendChild(errorDiv);
+                            }
+                        });
+                        
+                        audioPlayer.addEventListener('error', (e) => {
+                            console.error('Audio playback error:', e);
+                            const errorDiv = document.createElement('div');
+                            errorDiv.className = 'error-message';
+                            errorDiv.textContent = `Audio playback error: ${e.message || 'Unknown error'}`;
+                            messageDiv.appendChild(errorDiv);
+                        });
+                        
+                        audioPlayer.addEventListener('canplay', () => {
+                            console.log('Audio can start playing');
+                        });
+                        
+                        // Auto-play the audio (note: some browsers require user interaction first)
+                        audioPlayer.play().catch(e => {
+                            console.log('Auto-play prevented:', e.message);
+                            // Don't show this as an error since it's normal browser behavior
+                        });
+                        
+                        messageDiv.appendChild(audioPlayer);
+                        
+                        // Add debug info about audio
+                        const audioDebugDiv = document.createElement('div');
+                        audioDebugDiv.className = 'audio-debug';
+                        audioDebugDiv.innerHTML = `Audio data: ${audioData.length} chars, Type: ${audioSrc.split(';')[0].split(':')[1] || 'unknown'}`;
+                        messageDiv.appendChild(audioDebugDiv);
+                        
+                    } else {
+                        console.warn('No audio data provided');
+                        const errorDiv = document.createElement('div');
+                        errorDiv.className = 'error-message';
+                        errorDiv.textContent = 'No audio data received';
+                        messageDiv.appendChild(errorDiv);
+                    }
+                } catch (error) {
+                    console.error('Error creating audio player:', error);
+                    const errorDiv = document.createElement('div');
+                    errorDiv.className = 'error-message';
+                    errorDiv.textContent = `Error creating audio: ${error.message}`;
+                    messageDiv.appendChild(errorDiv);
+                }
+            }
+            
+            conversationEl.appendChild(messageDiv);
+            conversationEl.scrollTop = conversationEl.scrollHeight;
+        }
+        
+        // Start voice recognition
+        startBtn.addEventListener('click', async () => {
+            try {
+                const response = await fetch('/start-voice-bot', { method: 'POST' });
+                const data = await response.json();
+                
+                if (data.success) {
+                    statusEl.textContent = 'Status: Active - Listening for commands';
+                    startBtn.disabled = true;
+                    stopBtn.disabled = false;
+                    addMessage('Voice recognition started. Start speaking!', false);
+                } else {
+                    statusEl.textContent = `Status: Error - ${data.error}`;
+                }
+            } catch (error) {
+                statusEl.textContent = `Status: Error - ${error.message}`;
+            }
+        });
+        
+        // Stop voice recognition
+        stopBtn.addEventListener('click', async () => {
+            try {
+                const response = await fetch('/stop-voice-bot', { method: 'POST' });
+                const data = await response.json();
+                
+                if (data.success) {
+                    statusEl.textContent = 'Status: Inactive';
+                    startBtn.disabled = false;
+                    stopBtn.disabled = true;
+                    addMessage('Voice recognition stopped.', false);
+                } else {
+                    statusEl.textContent = `Status: Error - ${data.error}`;
+                }
+            } catch (error) {
+                statusEl.textContent = `Status: Error - ${error.message}`;
+            }
+        });
+        
+        // Speak test message
+        speakBtn.addEventListener('click', async () => {
+            try {
+                const formData = new FormData();
+                formData.append('text', 'Hello, how are you today?');
+                formData.append('emotion', 'Happy');
+                
+                const response = await fetch('/speak-test', { 
+                    method: 'POST',
+                    body: formData
+                });
+                const data = await response.json();
+                
+                if (data.success) {
+                    const debugInfo = `TTS Status: ${data.status}, Voice ID: ${data.voice_id || 'N/A'}`;
+                    addMessage(data.text, false, data.emotion, data.status, data.audio_base64, debugInfo);
+                } else {
+                    statusEl.textContent = `Status: Error - ${data.error}`;
+                    addMessage(`Error: ${data.error}`, false);
+                }
+            } catch (error) {
+                statusEl.textContent = `Status: Error - ${error.message}`;
+                addMessage(`Error: ${error.message}`, false);
+            }
+        });
+        
+        // Process LLM response and generate TTS
+        async function processUserInput(text) {
+            try {
+                // First get LLM response
+                const llmResponse = await fetch('/conversation', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        prompt: text,
+                        use_semantic_cache: true,
+                        similarity_threshold: 0.9
+                    }),
+                });
+                
+                if (!llmResponse.ok) {
+                    throw new Error(`LLM request failed: ${llmResponse.status}`);
+                }
+                
+                const llmData = await llmResponse.json();
+                
+                // Then generate TTS for the response
+                const formData = new FormData();
+                formData.append('command', 'speak');
+                formData.append('text', llmData.response_text);
+                formData.append('emotion', llmData.emotion);
+                
+                const ttsResponse = await fetch('/manual-command', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                if (!ttsResponse.ok) {
+                    throw new Error(`TTS request failed: ${ttsResponse.status}`);
+                }
+                
+                const ttsData = await ttsResponse.json();
+                
+                if (ttsData.success) {
+                    const debugInfo = `TTS Status: ${ttsData.status}, Audio length: ${ttsData.audio_length || 'unknown'} bytes`;
+                    addMessage(ttsData.response_text, false, ttsData.emotion, ttsData.status, ttsData.audio_base64, debugInfo);
+                } else {
+                    addMessage(`TTS Error: ${ttsData.error}`, false);
+                }
+                
+            } catch (error) {
+                console.error('Error processing input:', error);
+                addMessage(`Error: ${error.message}`, false);
+            }
+        }
+        
+        // Send manual message
+        sendBtn.addEventListener('click', async () => {
+            const text = manualInput.value.trim();
+            if (!text) return;
+            
+            addMessage(text, true);
+            manualInput.value = '';
+            
+            await processUserInput(text);
+        });
+        
+        // Allow pressing Enter to send message
+        manualInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                sendBtn.click();
+            }
+        });
+        
+        // Setup EventSource for real-time updates from voice recognition
+        const eventSource = new EventSource('/voice-bot-events');
+        
+        eventSource.addEventListener('message', (event) => {
+            try {
+                const data = JSON.parse(event.data);
+                
+                if (data.text && data.audio && data.emotion) {
+                    const debugInfo = `Voice Recognition Response, Audio length: ${data.audio_length || 'unknown'}`;
+                    addMessage(data.text, false, data.emotion, 'voice_generated', data.audio, debugInfo);
+                }
+            } catch (error) {
+                console.error('Error parsing event data:', error);
+            }
+        });
+        
+        eventSource.addEventListener('error', (event) => {
+            console.error('EventSource failed:', event);
+            setTimeout(() => {
+                console.log('Attempting to reconnect...');
+                // The browser will automatically reconnect
+            }, 5000);
+        });
+        
+        // Cleanup on page unload
+        window.addEventListener('beforeunload', () => {
+            eventSource.close();
+        });
+    </script>
+</body>
+</html>

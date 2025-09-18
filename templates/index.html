@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conversational AI with Vector DB and Deepgram</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        .chat-container { border: 1px solid #ddd; border-radius: 5px; padding: 20px; margin-bottom: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; }
+        input[type=text], textarea { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; }
+        button { background-color: #4CAF50; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #45a049; }
+        .response { margin-top: 20px; padding: 10px; background-color: #f9f9f9; border-radius: 4px; }
+        .audio-player { margin-top: 10px; }
+        .options { margin-top: 10px; padding: 10px; background-color: #f0f0f0; border-radius: 4px; }
+        .nav-links { margin-bottom: 20px; }
+        .nav-links a { margin-right: 15px; color: #4CAF50; text-decoration: none; }
+        .nav-links a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>Conversational AI with Vector DB and Deepgram</h1>
+    
+    <div class="nav-links">
+        <a href="/">Chat</a>
+        <a href="/upload">Speech-to-Text</a>
+    </div>
+    
+    <div class="chat-container">
+        <form id="chat-form">
+            <div class="form-group">
+                <label for="prompt">Your message:</label>
+                <textarea id="prompt" name="prompt" rows="4" required></textarea>
+            </div>
+            
+            <div class="options">
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="use_semantic_cache" name="use_semantic_cache" checked>
+                        Use semantic cache
+                    </label>
+                </div>
+                
+                <div class="form-group">
+                    <label for="similarity_threshold">Similarity threshold (0.0-1.0):</label>
+                    <input type="range" id="similarity_threshold" name="similarity_threshold" min="0.5" max="1.0" step="0.05" value="0.9">
+                    <span id="threshold-value">0.9</span>
+                </div>
+            </div>
+            
+            <button type="submit">Send</button>
+        </form>
+        
+        <div class="response" id="response-container" style="display: none;">
+            <h3>Response:</h3>
+            <p id="response-text"></p>
+            <p id="emotion"></p>
+            <p id="cache-status"></p>
+            <div class="audio-player">
+                <audio id="audio-player" controls></audio>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        document.getElementById('similarity_threshold').addEventListener('input', function() {
+            document.getElementById('threshold-value').textContent = this.value;
+        });
+        
+        document.getElementById('chat-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const prompt = document.getElementById('prompt').value;
+            const useSemanticCache = document.getElementById('use_semantic_cache').checked;
+            const similarityThreshold = document.getElementById('similarity_threshold').value;
+            
+            const response = await fetch('/conversation', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    prompt: prompt,
+                    use_semantic_cache: useSemanticCache,
+                    similarity_threshold: parseFloat(similarityThreshold)
+                }),
+            });
+            
+            const data = await response.json();
+            
+            // Display the response
+            document.getElementById('response-container').style.display = 'block';
+            document.getElementById('response-text').textContent = data.response_text;
+            document.getElementById('emotion').textContent = `Emotion: ${data.emotion}`;
+            document.getElementById('cache-status').textContent = `Cache status: ${data.status}`;
+            
+            // Set the audio source
+            const audioPlayer = document.getElementById('audio-player');
+            audioPlayer.src = `/audio/${data.audio_file.split('/').pop()}`;
+            audioPlayer.load();
+        });
+    </script>
+</body>
+</html>
+            
